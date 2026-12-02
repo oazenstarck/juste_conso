@@ -1,0 +1,393 @@
+name,year,weight,horsepower,cylinders,conso_1100km
+chevrolet chevelle malibu,1970,1589,132,5031,13.1
+buick skylark 320,1970,1675,167,5735,15.7
+plymouth satellite,1970,1559,152,5211,13.1
+amc rebel sst,1970,1557,152,4982,14.7
+ford torino,1970,1564,142,4949,13.8
+ford galaxie 500,1970,1969,201,7030,15.7
+chevrolet impala,1970,1975,223,7440,16.8
+plymouth fury iii,1970,1956,218,7210,16.8
+pontiac catalina,1970,2007,228,7456,16.8
+amc ambassador dpl,1970,1746,193,6391,15.7
+dodge challenger se,1970,1616,172,6276,15.7
+plymouth 'cuda 340,1970,1637,162,5572,16.8
+chevrolet monte carlo,1970,1706,152,6555,15.7
+buick estate wagon (sw),1970,1400,228,7456,16.8
+toyota corona mark ii,1970,1076,96,1852,9.8
+plymouth duster,1970,1285,96,3245,10.7
+amc hornet,1970,1258,98,3261,13.1
+ford maverick,1970,1173,86,3277,11.2
+datsun pl510,1970,966,89,1590,8.7
+volkswagen 1131 deluxe sedan,1970,832,47,1590,9.0
+peugeot 504,1970,1212,88,1803,9.4
+audi 100 ls,1970,1102,91,1753,9.8
+saab 99e,1970,1077,96,1704,9.4
+bmw 2002,1970,1013,115,1983,9.0
+amc gremlin,1970,1201,91,3261,11.2
+ford f250,1970,2093,218,5899,23.5
+chevrolet c20,1970,1985,203,5031,23.5
+dodge d200,1970,1988,213,5211,21.4
+international 1200d,1970,2146,196,4982,26.1
+datsun pl510,1971,966,89,1590,8.7
+chevrolet vega 2300,1971,1027,91,2294,8.4
+toyota corona,1971,1011,96,1852,9.4
+amc gremlin,1971,1195,101,3802,12.4
+plymouth satellite custom,1971,1560,106,3687,14.7
+chevrolet chevelle malibu,1971,1510,101,4097,13.8
+ford torino 500,1971,1498,89,4097,12.4
+amc matador,1971,1491,101,3802,13.1
+chevrolet impala,1971,1909,167,5735,16.8
+pontiac catalina brougham,1971,2025,177,6555,16.8
+ford galaxie 500,1971,1884,155,5752,16.8
+plymouth fury iii,1971,1858,152,5211,16.8
+dodge monaco (sw),1971,2248,183,6276,19.6
+ford country squire (sw),1971,2153,172,6555,18.1
+pontiac safari (sw),1971,2331,177,6555,18.1
+amc hornet sportabout (sw),1971,1344,112,4228,13.1
+chevrolet vega (sw),1971,1092,73,2294,10.7
+pontiac firebird,1971,1489,101,4097,12.4
+ford mustang,1971,1424,89,4097,13.1
+mercury capri 2000,1971,1007,87,1999,10.2
+opel 1900,1971,963,91,1901,8.4
+peugeot 304,1971,941,71,1295,7.8
+fiat 124b,1971,937,77,1442,7.8
+toyota corolla 1200,1971,804,66,1163,7.6
+datsun 1200,1971,732,70,1180,6.7
+volkswagen model 111,1971,832,61,1590,8.7
+plymouth cricket,1971,887,71,1491,9.0
+toyota corona hardtop,1972,1033,96,1852,9.8
+dodge colt hardtop,1972,964,81,1598,9.4
+volkswagen type 3,1972,1022,55,1590,10.2
+chevrolet vega,1972,1092,91,2294,11.8
+ford pinto runabout,1972,1010,87,1999,11.2
+chevrolet impala,1972,1939,167,5735,18.1
+pontiac catalina,1972,1989,177,6555,16.8
+plymouth fury iii,1972,1876,152,5211,15.7
+ford galaxie 500,1972,1873,155,5752,16.8
+amc ambassador sst,1972,1666,152,4982,13.8
+mercury marquis,1972,2101,211,7030,21.4
+buick lesabre custom,1972,2042,157,5735,18.1
+oldsmobile delta 88 royale,1972,2021,162,5735,19.6
+chrysler newport royal,1972,2006,193,6555,18.1
+mazda rx2 coupe,1972,1057,98,1147,12.4
+amc matador (sw),1972,1765,152,4982,15.7
+chevrolet chevelle concours (sw),1972,1859,132,5031,18.1
+ford gran torino (sw),1972,1948,142,4949,18.1
+plymouth satellite custom (sw),1972,1849,152,5211,16.8
+volvo 145e (sw),1972,1330,114,1983,13.1
+volkswagen 411 (sw),1972,1139,77,1983,10.7
+peugeot 504 (sw),1972,1351,88,1966,11.2
+renault 12 (sw),1972,993,70,1573,9.0
+ford pinto (sw),1972,1086,87,1999,10.7
+datsun 510 (sw),1972,1038,93,1590,8.4
+toyota corona mark ii (sw),1972,1137,98,1966,10.2
+dodge colt (sw),1972,982,81,1606,8.4
+toyota corolla 1600 (sw),1972,953,89,1590,8.7
+buick century 350,1973,1860,177,5735,18.1
+amc matador,1973,1666,152,4982,16.8
+chevrolet malibu,1973,1809,147,5735,18.1
+ford gran torino,1973,1833,139,4949,16.8
+dodge coronet custom,1973,1713,152,5211,15.7
+mercury marquis brougham,1973,2246,201,7030,19.6
+chevrolet caprice classic,1973,2025,152,6555,18.1
+ford ltd,1973,1979,160,5752,18.1
+plymouth fury gran sedan,1973,1922,152,5211,16.8
+chrysler new yorker brougham,1973,2148,218,7210,18.1
+buick electra 225 custom,1973,2246,228,7456,19.6
+amc ambassador brougham,1973,1733,177,5899,18.1
+plymouth valiant,1973,1416,106,3687,13.1
+chevrolet nova custom,1973,1487,101,4097,14.7
+amc hornet,1973,1336,101,3802,13.1
+ford maverick,1973,1370,89,4097,13.1
+plymouth duster,1973,1317,96,3245,10.2
+volkswagen super beetle,1973,885,47,1590,9.0
+chevrolet impala,1973,2267,152,6555,21.4
+ford country,1973,2225,169,6555,19.6
+plymouth custom suburb,1973,2111,172,5899,18.1
+oldsmobile vista cruiser,1973,2041,183,5735,19.6
+amc gremlin,1973,1265,101,3802,13.1
+toyota carina,1973,1034,89,1590,11.8
+chevrolet vega,1973,1089,73,2294,11.2
+datsun 610,1973,1079,95,1770,10.7
+mazda rx3,1973,963,91,1147,13.1
+ford pinto,1973,1048,86,1999,12.4
+mercury capri v6,1973,1121,109,2540,11.2
+fiat 124 sport coupe,1973,1027,91,1606,9.0
+chevrolet monte carlo s,1973,1852,147,5735,15.7
+pontiac grand prix,1973,1940,233,6555,14.7
+fiat 128,1973,847,50,1114,8.1
+opel manta,1973,979,76,1901,9.8
+audi 100ls,1973,1171,92,1868,11.8
+volvo 144ea,1973,1301,114,1983,12.4
+dodge dart custom,1973,1542,152,5211,15.7
+saab 99le,1973,1207,112,1983,9.8
+toyota mark ii,1973,1273,124,2556,11.8
+oldsmobile omega,1973,1662,183,5735,21.4
+plymouth duster,1974,1407,96,3245,11.8
+amc hornet,1974,1316,101,3802,12.4
+chevrolet nova,1974,1513,101,4097,15.7
+datsun b210,1974,885,68,1295,7.6
+ford pinto,1974,1112,81,1999,9.0
+toyota corolla 1200,1974,833,66,1163,7.4
+chevrolet vega,1974,1153,76,2294,9.4
+chevrolet chevelle malibu classic,1974,1715,101,4097,14.7
+amc matador,1974,1647,112,4228,14.7
+plymouth satellite sebring,1974,1639,106,3687,13.1
+ford gran torino,1974,1878,142,4949,14.7
+buick century luxus (sw),1974,2131,152,5735,18.1
+dodge coronet custom (sw),1974,2022,152,5211,16.8
+ford gran torino (sw),1974,2104,142,4949,16.8
+amc matador (sw),1974,1931,152,4982,16.8
+audi fox,1974,1007,84,1606,8.1
+volkswagen dasher,1974,890,68,1295,9.0
+opel manta,1974,1043,79,1590,9.0
+toyota corona,1974,748,53,1245,7.6
+datsun 710,1974,909,62,1360,7.4
+dodge colt,1974,964,76,1475,8.4
+fiat 128,1974,956,76,1475,9.8
+fiat 124 tc,1974,1019,76,1901,9.0
+honda civic,1974,1129,98,1966,9.8
+subaru,1974,1085,94,1770,9.0
+fiat x1.9,1974,907,68,1295,7.6
+plymouth valiant custom,1975,1481,96,3687,12.4
+chevrolet nova,1975,1569,106,4097,13.1
+mercury monarch,1975,1557,73,4097,15.7
+ford maverick,1975,1432,73,4097,15.7
+pontiac catalina,1975,2117,172,6555,14.7
+chevrolet bel air,1975,2014,147,5735,15.7
+plymouth grand fury,1975,2040,152,5211,14.7
+ford ltd,1975,2112,150,5752,16.8
+buick century,1975,1772,112,3785,13.8
+chevrolet chevelle malibu,1975,1768,106,4097,14.7
+amc matador,1975,1692,112,4228,15.7
+plymouth fury,1975,1717,96,3687,13.1
+buick skyhawk,1975,1378,112,3785,11.2
+chevrolet monza 2+2,1975,1461,112,4293,11.8
+ford mustang ii,1975,1437,131,4949,18.1
+toyota corolla,1975,985,76,1590,8.1
+ford pinto,1975,1197,84,2294,10.2
+amc gremlin,1975,1322,101,3802,11.8
+pontiac astro,1975,1176,79,2294,10.2
+toyota corona,1975,1226,97,2196,9.8
+volkswagen dasher,1975,1008,72,1475,9.4
+datsun 710,1975,1154,98,1950,9.8
+ford pinto,1975,1354,98,2802,13.1
+volkswagen rabbit,1975,879,71,1475,8.1
+amc pacer,1975,1456,91,3802,12.4
+audi 100ls,1975,1222,96,1885,10.2
+peugeot 504,1975,1341,89,1966,10.2
+volvo 244dl,1975,1336,99,1983,10.7
+saab 99le,1975,1212,117,1983,9.4
+honda civic cvcc,1975,814,54,1491,7.1
+fiat 131,1976,1118,87,1753,8.4
+opel 1900,1976,1007,82,1901,9.4
+mercury capri ii,1976,1167,93,2294,9.4
+dodge colt,1976,1023,80,1606,9.0
+renault 12tl,1976,999,84,1655,8.7
+chevrolet chevelle malibu classic,1976,1912,142,4998,13.4
+dodge coronet brougham,1976,1901,152,5211,14.7
+amc matador,1976,1797,122,4982,15.2
+ford gran torino,1976,1912,154,5752,16.2
+plymouth valiant,1976,1466,101,3687,10.7
+chevrolet nova,1976,1521,106,4097,10.7
+ford maverick,1976,1366,82,3277,9.8
+amc hornet,1976,1399,91,3802,10.5
+chevrolet chevette,1976,923,53,1393,8.1
+chevrolet woody,1976,982,61,1606,9.6
+volkswagen rabbit,1976,879,71,1475,8.1
+honda civic,1976,814,54,1491,7.1
+dodge aspen se,1976,1656,101,3687,11.8
+ford granada ghia,1976,1621,79,4097,13.1
+pontiac ventura sj,1976,1653,112,4097,12.7
+amc pacer d/l,1976,1448,96,4228,13.4
+volkswagen rabbit,1976,828,72,1590,8.0
+datsun b-210,1976,903,71,1393,7.4
+toyota corolla,1976,977,76,1590,8.4
+ford pinto,1976,1163,73,2294,8.9
+volvo 245,1976,1429,103,2130,11.8
+plymouth volare premier v8,1976,1787,152,5211,18.1
+peugeot 504,1976,1483,89,1966,12.4
+toyota mark ii,1976,1329,110,2556,12.4
+mercedes-benz 280s,1976,1733,122,2753,14.3
+cadillac seville,1976,1987,183,5735,14.3
+chevrolet c10,1976,1839,147,5735,18.1
+ford f108,1976,1755,132,4949,18.1
+dodge d100,1976,1703,152,5211,18.1
+honda accord cvcc,1977,928,69,1606,7.5
+buick opel isuzu deluxe,1977,977,81,1819,7.8
+renault 5 gtl,1977,828,59,1295,6.5
+plymouth arrow gs,1977,1043,97,1999,9.2
+datsun f-10 hatchback,1977,882,71,1393,7.0
+chevrolet caprice classic,1977,1760,147,4998,13.4
+oldsmobile cutlass supreme,1977,1842,112,4261,13.8
+dodge monaco brougham,1977,1878,147,5211,15.2
+mercury cougar brougham,1977,1948,132,4949,15.7
+chevrolet concours,1977,1597,112,4097,13.4
+buick skylark,1977,1554,106,3785,11.5
+plymouth volare custom,1977,1647,101,3687,12.4
+ford granada,1977,1599,99,4097,12.7
+pontiac grand prix lj,1977,1914,183,6555,14.7
+chevrolet monte carlo landau,1977,1889,172,5735,15.2
+chrysler cordoba,1977,1962,193,6555,15.2
+ford thunderbird,1977,1966,151,5752,14.7
+volkswagen rabbit custom,1977,880,79,1590,8.1
+pontiac sunbird coupe,1977,1243,89,2474,9.6
+toyota corolla liftback,1977,1027,76,1590,9.0
+ford mustang ii 2+2,1977,1250,90,2294,9.2
+chevrolet chevette,1977,930,64,1606,7.7
+dodge colt m/m,1977,941,84,1606,7.0
+subaru dl,1977,900,68,1590,7.8
+volkswagen dasher,1977,993,79,1590,7.7
+datsun 810,1977,1277,98,2393,10.7
+bmw 320i,1977,1179,112,1983,10.9
+mazda rx-4,1977,1234,112,1311,10.9
+volkswagen rabbit custom diesel,1978,900,49,1475,5.5
+ford fiesta,1978,816,67,1606,6.5
+mazda glc deluxe,1978,900,53,1278,7.2
+datsun b210 gx,1978,939,71,1393,6.0
+honda civic cvcc,1978,816,61,1491,6.5
+oldsmobile cutlass salon brougham,1978,1526,112,4261,11.8
+dodge diplomat,1978,1694,142,5211,12.1
+mercury monarch ghia,1978,1619,141,4949,11.6
+pontiac phoenix lj,1978,1603,106,3785,12.3
+chevrolet malibu,1978,1431,96,3277,11.5
+ford fairmont (auto),1978,1345,86,3277,11.6
+ford fairmont (man),1978,1234,89,2294,9.4
+plymouth volare,1978,1556,101,3687,11.5
+amc concord,1978,1456,91,3802,12.1
+buick century special,1978,1533,106,3785,11.4
+mercury zephyr,1978,1393,86,3277,11.3
+dodge aspen,1978,1642,112,3687,12.6
+amc concord d/l,1978,1547,122,4228,13.0
+chevrolet monte carlo landau,1978,1554,147,4998,12.3
+buick regal sport coupe (turbo),1978,1563,167,3785,13.3
+ford futura,1978,1454,141,4949,13.0
+dodge magnum xe,1978,1851,142,5211,13.4
+chevrolet chevette,1978,977,69,1606,7.8
+toyota corona,1978,1161,96,2196,8.6
+datsun 510,1978,1043,98,1950,8.6
+dodge omni,1978,1012,76,1721,7.6
+toyota celica gt liftback,1978,1141,96,2196,11.1
+plymouth sapporo,1978,1245,106,2556,10.1
+oldsmobile starfire sx,1978,1295,86,2474,9.9
+datsun 200-sx,1978,1091,98,1950,9.8
+audi 5000,1978,1284,104,2147,11.6
+volvo 264gl,1978,1424,127,2671,13.8
+saab 99gle,1978,1268,117,1983,10.9
+peugeot 604sl,1978,1547,135,2671,14.5
+volkswagen scirocco,1978,903,72,1458,7.5
+honda accord lx,1978,968,69,1606,8.0
+pontiac lemans v6,1979,1472,117,3785,10.9
+mercury zephyr 6,1979,1356,86,3277,11.9
+ford fairmont 4,1979,1311,89,2294,10.5
+amc concord dl 6,1979,1481,91,3802,11.6
+dodge aspen 6,1979,1524,112,3687,11.4
+chevrolet caprice classic,1979,1742,132,4998,13.8
+ford ltd landau,1979,1690,131,4949,13.4
+mercury grand marquis,1979,1794,140,5752,14.3
+dodge st. regis,1979,1737,137,5211,12.9
+buick estate wagon (sw),1979,1978,157,5735,13.9
+ford country squire (sw),1979,1839,144,5752,15.2
+chevrolet malibu classic (sw),1979,1635,127,4375,12.3
+chrysler lebaron town @ country (sw),1979,1787,152,5899,12.7
+volkswagen rabbit custom,1979,873,72,1458,7.4
+mazda glc deluxe,1979,896,66,1409,6.9
+dodge colt hatchback custom,1979,869,81,1606,6.6
+amc spirit dl,1979,1211,81,1983,8.6
+mercedes-benz 300d,1979,1601,78,2999,9.3
+cadillac eldorado,1979,1769,127,5735,10.2
+peugeot 504,1979,1447,72,2311,8.6
+oldsmobile cutlass salon brougham,1979,1551,91,4261,9.8
+plymouth horizon,1979,998,71,1721,6.9
+plymouth horizon tc3,1979,975,71,1721,6.8
+datsun 210,1979,916,66,1393,7.4
+fiat strada custom,1979,966,70,1491,6.3
+buick skylark limited,1979,1211,91,2474,8.3
+chevrolet citation,1979,1177,117,2835,8.2
+oldsmobile omega brougham,1979,1225,117,2835,8.8
+pontiac phoenix,1979,1159,91,2474,7.0
+volkswagen rabbit,1980,973,77,1606,5.7
+toyota corolla tercel,1980,893,61,1458,6.2
+chevrolet chevette,1980,962,71,1606,7.3
+datsun 310,1980,916,66,1409,6.3
+chevrolet citation,1980,1215,91,2474,8.4
+ford fairmont,1980,1302,89,2294,8.9
+amc concord,1980,1362,91,2474,9.7
+dodge aspen,1980,1534,91,3687,12.3
+audi 4000,1980,992,79,1590,6.9
+toyota corona liftback,1980,1230,91,2196,7.9
+mazda 626,1980,1153,76,1966,7.5
+datsun 510 hatchback,1980,1104,93,1950,6.4
+toyota corolla,1980,1027,76,1770,7.3
+mazda glc,1980,957,66,1409,5.0
+dodge colt,1980,1270,106,2556,8.4
+datsun 210,1980,957,66,1393,5.8
+volkswagen rabbit c (diesel),1980,946,49,1475,5.3
+volkswagen dasher (diesel),1980,1059,49,1475,5.4
+audi 5000s (diesel),1980,1338,68,1983,6.5
+mercedes-benz 240d,1980,1474,68,2393,7.8
+honda civic 1500 gl,1980,839,68,1491,5.3
+subaru dl,1980,973,68,1590,7.0
+volkswagen rabbit,1980,837,63,1458,7.9
+datsun 280-zx,1980,1320,134,2753,7.2
+mazda rx-7 gs,1980,1098,101,1147,9.9
+triumph tr7 coupe,1980,1134,89,1999,6.7
+honda accord,1980,1039,73,1753,7.3
+plymouth reliant,1981,1129,85,2212,8.6
+buick skylark,1981,1195,85,2474,8.8
+dodge aries wagon (sw),1981,1188,93,2556,9.1
+chevrolet citation,1981,1236,112,2835,10.0
+plymouth reliant,1981,1082,85,2212,7.8
+toyota starlet,1981,796,59,1295,6.0
+plymouth champ,1981,850,65,1409,6.0
+honda civic 1300,1981,798,61,1327,6.7
+subaru,1981,937,68,1590,7.3
+datsun 210 mpg,1981,896,66,1393,6.4
+toyota tercel,1981,930,63,1458,6.2
+mazda glc 4,1981,900,69,1491,6.9
+plymouth horizon 4,1981,1005,64,1721,6.8
+ford escort 4w,1981,928,66,1606,6.8
+ford escort 2h,1981,1080,66,1606,7.9
+volkswagen jetta,1981,993,75,1721,7.1
+honda prelude,1981,1002,76,1753,7.0
+toyota corolla,1981,1066,76,1770,7.3
+datsun 200sx,1981,1186,101,1950,7.1
+mazda 626,1981,1195,75,1966,7.4
+peugeot 505s turbo diesel,1981,1465,81,2311,8.4
+volvo diesel,1981,1433,77,2376,7.7
+toyota cressida,1981,1315,118,2753,9.3
+datsun 810 maxima,1981,1329,122,2393,9.7
+buick century,1981,1549,112,3785,10.5
+oldsmobile cutlass ls,1981,1690,106,5735,8.8
+ford granada gl,1981,1388,89,3277,11.6
+chrysler lebaron salon,1981,1572,86,3687,13.4
+chevrolet cavalier,1982,1182,89,1835,8.4
+chevrolet cavalier wagon,1982,1197,89,1835,8.7
+chevrolet cavalier 2-door,1982,1086,89,1835,6.9
+pontiac j2000 se hatchback,1982,1168,86,1835,7.6
+dodge aries se,1982,1145,85,2212,8.1
+pontiac phoenix,1982,1241,91,2474,8.7
+ford fairmont futura,1982,1300,93,2294,9.8
+volkswagen rabbit l,1982,898,75,1721,6.5
+mazda glc custom l,1982,919,69,1491,6.4
+mazda glc custom,1982,894,69,1491,7.6
+plymouth horizon miser,1982,964,64,1721,6.2
+mercury lynx l,1982,964,71,1606,6.5
+nissan stanza xe,1982,980,89,1966,6.5
+honda accord,1982,1000,76,1753,6.5
+toyota corolla,1982,1018,71,1770,6.9
+honda civic,1982,891,68,1491,6.2
+honda civic (auto),1982,891,68,1491,7.4
+datsun 310 gx,1982,905,68,1491,6.2
+buick century limited,1982,1336,112,2966,9.4
+oldsmobile cutlass ciera (diesel),1982,1368,86,4293,6.2
+chrysler lebaron medallion,1982,1173,93,2556,9.0
+ford granada l,1982,1286,114,3802,10.7
+toyota celica gt,1982,1209,97,2360,7.4
+dodge charger 2.2,1982,1075,85,2212,6.5
+chevrolet camaro,1982,1338,91,2474,8.7
+ford mustang gl,1982,1266,87,2294,8.7
+volkswagen pickup,1982,966,53,1590,5.3
+dodge rampage,1982,1041,85,2212,7.4
+ford ranger,1982,1191,80,1966,8.4
+chevrolet s-10,1982,1234,83,1950,7.6
