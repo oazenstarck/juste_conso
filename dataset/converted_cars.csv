@@ -1,399 +1,399 @@
 car_name,brand,model,cylinders,displacement,horsepower,weight,acceleration,model_year,origin,horsepower_imputed,l_per_100km
-chevrolet chevelle malibu,chevrolet,chevelle malibu,8,307.0,130,3504,12.0,1970,usa,False,13.07
-buick skylark 320,buick,skylark 320,8,350.0,165,3693,11.5,1970,usa,False,15.68
-plymouth satellite,plymouth,satellite,8,318.0,150,3436,11.0,1970,usa,False,13.07
-amc rebel sst,amc,rebel sst,8,304.0,150,3433,12.0,1970,usa,False,14.7
-ford torino,ford,torino,8,302.0,140,3449,10.5,1970,usa,False,13.84
-ford galaxie 500,ford,galaxie 500,8,429.0,198,4341,10.0,1970,usa,False,15.68
-chevrolet impala,chevrolet,impala,8,454.0,220,4354,9.0,1970,usa,False,16.8
-plymouth fury iii,plymouth,fury iii,8,440.0,215,4312,8.5,1970,usa,False,16.8
-pontiac catalina,pontiac,catalina,8,455.0,225,4425,10.0,1970,usa,False,16.8
-amc ambassador dpl,amc,ambassador dpl,8,390.0,190,3850,8.5,1970,usa,False,15.68
-dodge challenger se,dodge,challenger se,8,383.0,170,3563,10.0,1970,usa,False,15.68
-plymouth 'cuda 340,plymouth,'cuda 340,8,340.0,160,3609,8.0,1970,usa,False,16.8
-chevrolet monte carlo,chevrolet,monte carlo,8,400.0,150,3761,9.5,1970,usa,False,15.68
-buick estate wagon (sw),buick,estate wagon (sw),8,455.0,225,3086,10.0,1970,usa,False,16.8
-toyota corona mark ii,toyota,corona mark ii,4,113.0,95,2372,15.0,1970,japan,False,9.8
-plymouth duster,plymouth,duster,6,198.0,95,2833,15.5,1970,usa,False,10.69
-amc hornet,amc,hornet,6,199.0,97,2774,15.5,1970,usa,False,13.07
-ford maverick,ford,maverick,6,200.0,85,2587,16.0,1970,usa,False,11.2
-datsun pl510,datsun,pl510,4,97.0,88,2130,14.5,1970,japan,False,8.71
-volkswagen 1131 deluxe sedan,volkswagen,1131 deluxe sedan,4,97.0,46,1835,20.5,1970,europe,False,9.05
-peugeot 504,peugeot,504,4,110.0,87,2672,17.5,1970,europe,False,9.41
-audi 100 ls,audi,100 ls,4,107.0,90,2430,14.5,1970,europe,False,9.8
-saab 99e,saab,99e,4,104.0,95,2375,17.5,1970,europe,False,9.41
-bmw 2002,bmw,2002,4,121.0,113,2234,12.5,1970,europe,False,9.05
-amc gremlin,amc,gremlin,6,199.0,90,2648,15.0,1970,usa,False,11.2
-ford f250,ford,f250,8,360.0,215,4615,14.0,1970,usa,False,23.52
-chevrolet c20,chevrolet,c20,8,307.0,200,4376,15.0,1970,usa,False,23.52
-dodge d200,dodge,d200,8,318.0,210,4382,13.5,1970,usa,False,21.38
-international 1200d,international,1200d,8,304.0,193,4732,18.5,1970,usa,False,26.13
-datsun pl510,datsun,pl510,4,97.0,88,2130,14.5,1971,japan,False,8.71
-chevrolet vega 2300,chevrolet,vega 2300,4,140.0,90,2264,15.5,1971,usa,False,8.4
-toyota corona,toyota,corona,4,113.0,95,2228,14.0,1971,japan,False,9.41
-ford pinto,ford,pinto,4,98.0,71,2046,19.0,1971,usa,True,9.41
-amc gremlin,amc,gremlin,6,232.0,100,2634,13.0,1971,usa,False,12.38
-plymouth satellite custom,plymouth,satellite custom,6,225.0,105,3439,15.5,1971,usa,False,14.7
-chevrolet chevelle malibu,chevrolet,chevelle malibu,6,250.0,100,3329,15.5,1971,usa,False,13.84
-ford torino 500,ford,torino 500,6,250.0,88,3302,15.5,1971,usa,False,12.38
-amc matador,amc,matador,6,232.0,100,3288,15.5,1971,usa,False,13.07
-chevrolet impala,chevrolet,impala,8,350.0,165,4209,12.0,1971,usa,False,16.8
-pontiac catalina brougham,pontiac,catalina brougham,8,400.0,175,4464,11.5,1971,usa,False,16.8
-ford galaxie 500,ford,galaxie 500,8,351.0,153,4154,13.5,1971,usa,False,16.8
-plymouth fury iii,plymouth,fury iii,8,318.0,150,4096,13.0,1971,usa,False,16.8
-dodge monaco (sw),dodge,monaco (sw),8,383.0,180,4955,11.5,1971,usa,False,19.6
-ford country squire (sw),ford,country squire (sw),8,400.0,170,4746,12.0,1971,usa,False,18.09
-pontiac safari (sw),pontiac,safari (sw),8,400.0,175,5140,12.0,1971,usa,False,18.09
-amc hornet sportabout (sw),amc,hornet sportabout (sw),6,258.0,110,2962,13.5,1971,usa,False,13.07
-chevrolet vega (sw),chevrolet,vega (sw),4,140.0,72,2408,19.0,1971,usa,False,10.69
-pontiac firebird,pontiac,firebird,6,250.0,100,3282,15.0,1971,usa,False,12.38
-ford mustang,ford,mustang,6,250.0,88,3139,14.5,1971,usa,False,13.07
-mercury capri 2000,mercury,capri 2000,4,122.0,86,2220,14.0,1971,usa,False,10.23
-opel 1900,opel,1900,4,116.0,90,2123,14.0,1971,europe,False,8.4
-peugeot 304,peugeot,304,4,79.0,70,2074,19.5,1971,europe,False,7.84
-fiat 124b,fiat,124b,4,88.0,76,2065,14.5,1971,europe,False,7.84
-toyota corolla 1200,toyota,corolla 1200,4,71.0,65,1773,19.0,1971,japan,False,7.59
-datsun 1200,datsun,1200,4,72.0,69,1613,18.0,1971,japan,False,6.72
-volkswagen model 111,volkswagen,model 111,4,97.0,60,1834,19.0,1971,europe,False,8.71
-plymouth cricket,plymouth,cricket,4,91.0,70,1955,20.5,1971,usa,False,9.05
-toyota corona hardtop,toyota,corona hardtop,4,113.0,95,2278,15.5,1972,japan,False,9.8
-dodge colt hardtop,dodge,colt hardtop,4,97.5,80,2126,17.0,1972,usa,False,9.41
-volkswagen type 3,volkswagen,type 3,4,97.0,54,2254,23.5,1972,europe,False,10.23
-chevrolet vega,chevrolet,vega,4,140.0,90,2408,19.5,1972,usa,False,11.76
-ford pinto runabout,ford,pinto runabout,4,122.0,86,2226,16.5,1972,usa,False,11.2
-chevrolet impala,chevrolet,impala,8,350.0,165,4274,12.0,1972,usa,False,18.09
-pontiac catalina,pontiac,catalina,8,400.0,175,4385,12.0,1972,usa,False,16.8
-plymouth fury iii,plymouth,fury iii,8,318.0,150,4135,13.5,1972,usa,False,15.68
-ford galaxie 500,ford,galaxie 500,8,351.0,153,4129,13.0,1972,usa,False,16.8
-amc ambassador sst,amc,ambassador sst,8,304.0,150,3672,11.5,1972,usa,False,13.84
-mercury marquis,mercury,marquis,8,429.0,208,4633,11.0,1972,usa,False,21.38
-buick lesabre custom,buick,lesabre custom,8,350.0,155,4502,13.5,1972,usa,False,18.09
-oldsmobile delta 88 royale,oldsmobile,delta 88 royale,8,350.0,160,4456,13.5,1972,usa,False,19.6
-chrysler newport royal,chrysler,newport royal,8,400.0,190,4422,12.5,1972,usa,False,18.09
-mazda rx2 coupe,mazda,rx2 coupe,3,70.0,97,2330,13.5,1972,japan,False,12.38
-amc matador (sw),amc,matador (sw),8,304.0,150,3892,12.5,1972,usa,False,15.68
-chevrolet chevelle concours (sw),chevrolet,chevelle concours (sw),8,307.0,130,4098,14.0,1972,usa,False,18.09
-ford gran torino (sw),ford,gran torino (sw),8,302.0,140,4294,16.0,1972,usa,False,18.09
-plymouth satellite custom (sw),plymouth,satellite custom (sw),8,318.0,150,4077,14.0,1972,usa,False,16.8
-volvo 145e (sw),volvo,145e (sw),4,121.0,112,2933,14.5,1972,europe,False,13.07
-volkswagen 411 (sw),volkswagen,411 (sw),4,121.0,76,2511,18.0,1972,europe,False,10.69
-peugeot 504 (sw),peugeot,504 (sw),4,120.0,87,2979,19.5,1972,europe,False,11.2
-renault 12 (sw),renault,12 (sw),4,96.0,69,2189,18.0,1972,europe,False,9.05
-ford pinto (sw),ford,pinto (sw),4,122.0,86,2395,16.0,1972,usa,False,10.69
-datsun 510 (sw),datsun,510 (sw),4,97.0,92,2288,17.0,1972,japan,False,8.4
-toyota corona mark ii (sw),toyota,corona mark ii (sw),4,120.0,97,2506,14.5,1972,japan,False,10.23
-dodge colt (sw),dodge,colt (sw),4,98.0,80,2164,15.0,1972,usa,False,8.4
-toyota corolla 1600 (sw),toyota,corolla 1600 (sw),4,97.0,88,2100,16.5,1972,japan,False,8.71
-buick century 350,buick,century 350,8,350.0,175,4100,13.0,1973,usa,False,18.09
-amc matador,amc,matador,8,304.0,150,3672,11.5,1973,usa,False,16.8
-chevrolet malibu,chevrolet,malibu,8,350.0,145,3988,13.0,1973,usa,False,18.09
-ford gran torino,ford,gran torino,8,302.0,137,4042,14.5,1973,usa,False,16.8
-dodge coronet custom,dodge,coronet custom,8,318.0,150,3777,12.5,1973,usa,False,15.68
-mercury marquis brougham,mercury,marquis brougham,8,429.0,198,4952,11.5,1973,usa,False,19.6
-chevrolet caprice classic,chevrolet,caprice classic,8,400.0,150,4464,12.0,1973,usa,False,18.09
-ford ltd,ford,ltd,8,351.0,158,4363,13.0,1973,usa,False,18.09
-plymouth fury gran sedan,plymouth,fury gran sedan,8,318.0,150,4237,14.5,1973,usa,False,16.8
-chrysler new yorker brougham,chrysler,new yorker brougham,8,440.0,215,4735,11.0,1973,usa,False,18.09
-buick electra 225 custom,buick,electra 225 custom,8,455.0,225,4951,11.0,1973,usa,False,19.6
-amc ambassador brougham,amc,ambassador brougham,8,360.0,175,3821,11.0,1973,usa,False,18.09
-plymouth valiant,plymouth,valiant,6,225.0,105,3121,16.5,1973,usa,False,13.07
-chevrolet nova custom,chevrolet,nova custom,6,250.0,100,3278,18.0,1973,usa,False,14.7
-amc hornet,amc,hornet,6,232.0,100,2945,16.0,1973,usa,False,13.07
-ford maverick,ford,maverick,6,250.0,88,3021,16.5,1973,usa,False,13.07
-plymouth duster,plymouth,duster,6,198.0,95,2904,16.0,1973,usa,False,10.23
-volkswagen super beetle,volkswagen,super beetle,4,97.0,46,1950,21.0,1973,europe,False,9.05
-chevrolet impala,chevrolet,impala,8,400.0,150,4997,14.0,1973,usa,False,21.38
-ford country,ford,country,8,400.0,167,4906,12.5,1973,usa,False,19.6
-plymouth custom suburb,plymouth,custom suburb,8,360.0,170,4654,13.0,1973,usa,False,18.09
-oldsmobile vista cruiser,oldsmobile,vista cruiser,8,350.0,180,4499,12.5,1973,usa,False,19.6
-amc gremlin,amc,gremlin,6,232.0,100,2789,15.0,1973,usa,False,13.07
-toyota carina,toyota,carina,4,97.0,88,2279,19.0,1973,japan,False,11.76
-chevrolet vega,chevrolet,vega,4,140.0,72,2401,19.5,1973,usa,False,11.2
-datsun 610,datsun,610,4,108.0,94,2379,16.5,1973,japan,False,10.69
-mazda rx3,mazda,rx3,3,70.0,90,2124,13.5,1973,japan,False,13.07
-ford pinto,ford,pinto,4,122.0,85,2310,18.5,1973,usa,False,12.38
-mercury capri v6,mercury,capri v6,6,155.0,107,2472,14.0,1973,usa,False,11.2
-fiat 124 sport coupe,fiat,124 sport coupe,4,98.0,90,2265,15.5,1973,europe,False,9.05
-chevrolet monte carlo s,chevrolet,monte carlo s,8,350.0,145,4082,13.0,1973,usa,False,15.68
-pontiac grand prix,pontiac,grand prix,8,400.0,230,4278,9.5,1973,usa,False,14.7
-fiat 128,fiat,128,4,68.0,49,1867,19.5,1973,europe,False,8.11
-opel manta,opel,manta,4,116.0,75,2158,15.5,1973,europe,False,9.8
-audi 100ls,audi,100ls,4,114.0,91,2582,14.0,1973,europe,False,11.76
-volvo 144ea,volvo,144ea,4,121.0,112,2868,15.5,1973,europe,False,12.38
-dodge dart custom,dodge,dart custom,8,318.0,150,3399,11.0,1973,usa,False,15.68
-saab 99le,saab,99le,4,121.0,110,2660,14.0,1973,europe,False,9.8
-toyota mark ii,toyota,mark ii,6,156.0,122,2807,13.5,1973,japan,False,11.76
-oldsmobile omega,oldsmobile,omega,8,350.0,180,3664,11.0,1973,usa,False,21.38
-plymouth duster,plymouth,duster,6,198.0,95,3102,16.5,1974,usa,False,11.76
-ford maverick,ford,maverick,6,200.0,104,2875,17.0,1974,usa,True,11.2
-amc hornet,amc,hornet,6,232.0,100,2901,16.0,1974,usa,False,12.38
-chevrolet nova,chevrolet,nova,6,250.0,100,3336,17.0,1974,usa,False,15.68
-datsun b210,datsun,b210,4,79.0,67,1950,19.0,1974,japan,False,7.59
-ford pinto,ford,pinto,4,122.0,80,2451,16.5,1974,usa,False,9.05
-toyota corolla 1200,toyota,corolla 1200,4,71.0,65,1836,21.0,1974,japan,False,7.35
-chevrolet vega,chevrolet,vega,4,140.0,75,2542,17.0,1974,usa,False,9.41
-chevrolet chevelle malibu classic,chevrolet,chevelle malibu classic,6,250.0,100,3781,17.0,1974,usa,False,14.7
-amc matador,amc,matador,6,258.0,110,3632,18.0,1974,usa,False,14.7
-plymouth satellite sebring,plymouth,satellite sebring,6,225.0,105,3613,16.5,1974,usa,False,13.07
-ford gran torino,ford,gran torino,8,302.0,140,4141,14.0,1974,usa,False,14.7
-buick century luxus (sw),buick,century luxus (sw),8,350.0,150,4699,14.5,1974,usa,False,18.09
-dodge coronet custom (sw),dodge,coronet custom (sw),8,318.0,150,4457,13.5,1974,usa,False,16.8
-ford gran torino (sw),ford,gran torino (sw),8,302.0,140,4638,16.0,1974,usa,False,16.8
-amc matador (sw),amc,matador (sw),8,304.0,150,4257,15.5,1974,usa,False,16.8
-audi fox,audi,fox,4,98.0,83,2219,16.5,1974,europe,False,8.11
-volkswagen dasher,volkswagen,dasher,4,79.0,67,1963,15.5,1974,europe,False,9.05
-opel manta,opel,manta,4,97.0,78,2300,14.5,1974,europe,False,9.05
-toyota corona,toyota,corona,4,76.0,52,1649,16.5,1974,japan,False,7.59
-datsun 710,datsun,710,4,83.0,61,2003,19.0,1974,japan,False,7.35
-dodge colt,dodge,colt,4,90.0,75,2125,14.5,1974,usa,False,8.4
-fiat 128,fiat,128,4,90.0,75,2108,15.5,1974,europe,False,9.8
-fiat 124 tc,fiat,124 tc,4,116.0,75,2246,14.0,1974,europe,False,9.05
-honda civic,honda,civic,4,120.0,97,2489,15.0,1974,japan,False,9.8
-subaru,subaru,unknown,4,108.0,93,2391,15.5,1974,japan,False,9.05
-fiat x1.9,fiat,x1.9,4,79.0,67,2000,16.0,1974,europe,False,7.59
-plymouth valiant custom,plymouth,valiant custom,6,225.0,95,3264,16.0,1975,usa,False,12.38
-chevrolet nova,chevrolet,nova,6,250.0,105,3459,16.0,1975,usa,False,13.07
-mercury monarch,mercury,monarch,6,250.0,72,3432,21.0,1975,usa,False,15.68
-ford maverick,ford,maverick,6,250.0,72,3158,19.5,1975,usa,False,15.68
-pontiac catalina,pontiac,catalina,8,400.0,170,4668,11.5,1975,usa,False,14.7
-chevrolet bel air,chevrolet,bel air,8,350.0,145,4440,14.0,1975,usa,False,15.68
-plymouth grand fury,plymouth,grand fury,8,318.0,150,4498,14.5,1975,usa,False,14.7
-ford ltd,ford,ltd,8,351.0,148,4657,13.5,1975,usa,False,16.8
-buick century,buick,century,6,231.0,110,3907,21.0,1975,usa,False,13.84
-chevrolet chevelle malibu,chevrolet,chevelle malibu,6,250.0,105,3897,18.5,1975,usa,False,14.7
-amc matador,amc,matador,6,258.0,110,3730,19.0,1975,usa,False,15.68
-plymouth fury,plymouth,fury,6,225.0,95,3785,19.0,1975,usa,False,13.07
-buick skyhawk,buick,skyhawk,6,231.0,110,3039,15.0,1975,usa,False,11.2
-chevrolet monza 2+2,chevrolet,monza 2+2,8,262.0,110,3221,13.5,1975,usa,False,11.76
-ford mustang ii,ford,mustang ii,8,302.0,129,3169,12.0,1975,usa,False,18.09
-toyota corolla,toyota,corolla,4,97.0,75,2171,16.0,1975,japan,False,8.11
-ford pinto,ford,pinto,4,140.0,83,2639,17.0,1975,usa,False,10.23
-amc gremlin,amc,gremlin,6,232.0,100,2914,16.0,1975,usa,False,11.76
-pontiac astro,pontiac,astro,4,140.0,78,2592,18.5,1975,usa,False,10.23
-toyota corona,toyota,corona,4,134.0,96,2702,13.5,1975,japan,False,9.8
-volkswagen dasher,volkswagen,dasher,4,90.0,71,2223,16.5,1975,europe,False,9.41
-datsun 710,datsun,710,4,119.0,97,2545,17.0,1975,japan,False,9.8
-ford pinto,ford,pinto,6,171.0,97,2984,14.5,1975,usa,False,13.07
-volkswagen rabbit,volkswagen,rabbit,4,90.0,70,1937,14.0,1975,europe,False,8.11
-amc pacer,amc,pacer,6,232.0,90,3211,17.0,1975,usa,False,12.38
-audi 100ls,audi,100ls,4,115.0,95,2694,15.0,1975,europe,False,10.23
-peugeot 504,peugeot,504,4,120.0,88,2957,17.0,1975,europe,False,10.23
-volvo 244dl,volvo,244dl,4,121.0,98,2945,14.5,1975,europe,False,10.69
-saab 99le,saab,99le,4,121.0,115,2671,13.5,1975,europe,False,9.41
-honda civic cvcc,honda,civic cvcc,4,91.0,53,1795,17.5,1975,japan,False,7.13
-fiat 131,fiat,131,4,107.0,86,2464,15.5,1976,europe,False,8.4
-opel 1900,opel,1900,4,116.0,81,2220,16.9,1976,europe,False,9.41
-mercury capri ii,mercury,capri ii,4,140.0,92,2572,14.9,1976,usa,False,9.41
-dodge colt,dodge,colt,4,98.0,79,2255,17.7,1976,usa,False,9.05
-renault 12tl,renault,12tl,4,101.0,83,2202,15.3,1976,europe,False,8.71
-chevrolet chevelle malibu classic,chevrolet,chevelle malibu classic,8,305.0,140,4215,13.0,1976,usa,False,13.44
-dodge coronet brougham,dodge,coronet brougham,8,318.0,150,4190,13.0,1976,usa,False,14.7
-amc matador,amc,matador,8,304.0,120,3962,13.9,1976,usa,False,15.18
-ford gran torino,ford,gran torino,8,351.0,152,4215,12.8,1976,usa,False,16.22
-plymouth valiant,plymouth,valiant,6,225.0,100,3233,15.4,1976,usa,False,10.69
-chevrolet nova,chevrolet,nova,6,250.0,105,3353,14.5,1976,usa,False,10.69
-ford maverick,ford,maverick,6,200.0,81,3012,17.6,1976,usa,False,9.8
-amc hornet,amc,hornet,6,232.0,90,3085,17.6,1976,usa,False,10.45
-chevrolet chevette,chevrolet,chevette,4,85.0,52,2035,22.2,1976,usa,False,8.11
-chevrolet woody,chevrolet,woody,4,98.0,60,2164,22.1,1976,usa,False,9.6
-volkswagen rabbit,volkswagen,rabbit,4,90.0,70,1937,14.2,1976,europe,False,8.11
-honda civic,honda,civic,4,91.0,53,1795,17.4,1976,japan,False,7.13
-dodge aspen se,dodge,aspen se,6,225.0,100,3651,17.7,1976,usa,False,11.76
-ford granada ghia,ford,granada ghia,6,250.0,78,3574,21.0,1976,usa,False,13.07
-pontiac ventura sj,pontiac,ventura sj,6,250.0,110,3645,16.2,1976,usa,False,12.71
-amc pacer d/l,amc,pacer d/l,6,258.0,95,3193,17.8,1976,usa,False,13.44
-volkswagen rabbit,volkswagen,rabbit,4,97.0,71,1825,12.2,1976,europe,False,7.97
-datsun b-210,datsun,b-210,4,85.0,70,1990,17.0,1976,japan,False,7.35
-toyota corolla,toyota,corolla,4,97.0,75,2155,16.4,1976,japan,False,8.4
-ford pinto,ford,pinto,4,140.0,72,2565,13.6,1976,usa,False,8.88
-volvo 245,volvo,245,4,130.0,102,3150,15.7,1976,europe,False,11.76
-plymouth volare premier v8,plymouth,volare premier v8,8,318.0,150,3940,13.2,1976,usa,False,18.09
-peugeot 504,peugeot,504,4,120.0,88,3270,21.9,1976,europe,False,12.38
-toyota mark ii,toyota,mark ii,6,156.0,108,2930,15.5,1976,japan,False,12.38
-mercedes-benz 280s,mercedes-benz,280s,6,168.0,120,3820,16.7,1976,europe,False,14.26
-cadillac seville,cadillac,seville,8,350.0,180,4380,12.1,1976,usa,False,14.26
-chevrolet c10,chevrolet,c10,8,350.0,145,4055,12.0,1976,usa,False,18.09
-ford f108,ford,f108,8,302.0,130,3870,15.0,1976,usa,False,18.09
-dodge d100,dodge,d100,8,318.0,150,3755,14.0,1976,usa,False,18.09
-honda accord cvcc,honda,accord cvcc,4,98.0,68,2045,18.5,1977,japan,False,7.47
-buick opel isuzu deluxe,buick,opel isuzu deluxe,4,111.0,80,2155,14.8,1977,usa,False,7.84
-renault 5 gtl,renault,5 gtl,4,79.0,58,1825,18.6,1977,europe,False,6.53
-plymouth arrow gs,plymouth,arrow gs,4,122.0,96,2300,15.5,1977,usa,False,9.22
-datsun f-10 hatchback,datsun,f-10 hatchback,4,85.0,70,1945,16.8,1977,japan,False,7.02
-chevrolet caprice classic,chevrolet,caprice classic,8,305.0,145,3880,12.5,1977,usa,False,13.44
-oldsmobile cutlass supreme,oldsmobile,cutlass supreme,8,260.0,110,4060,19.0,1977,usa,False,13.84
-dodge monaco brougham,dodge,monaco brougham,8,318.0,145,4140,13.7,1977,usa,False,15.18
-mercury cougar brougham,mercury,cougar brougham,8,302.0,130,4295,14.9,1977,usa,False,15.68
-chevrolet concours,chevrolet,concours,6,250.0,110,3520,16.4,1977,usa,False,13.44
-buick skylark,buick,skylark,6,231.0,105,3425,16.9,1977,usa,False,11.47
-plymouth volare custom,plymouth,volare custom,6,225.0,100,3630,17.7,1977,usa,False,12.38
-ford granada,ford,granada,6,250.0,98,3525,19.0,1977,usa,False,12.71
-pontiac grand prix lj,pontiac,grand prix lj,8,400.0,180,4220,11.1,1977,usa,False,14.7
-chevrolet monte carlo landau,chevrolet,monte carlo landau,8,350.0,170,4165,11.4,1977,usa,False,15.18
-chrysler cordoba,chrysler,cordoba,8,400.0,190,4325,12.2,1977,usa,False,15.18
-ford thunderbird,ford,thunderbird,8,351.0,149,4335,14.5,1977,usa,False,14.7
-volkswagen rabbit custom,volkswagen,rabbit custom,4,97.0,78,1940,14.5,1977,europe,False,8.11
-pontiac sunbird coupe,pontiac,sunbird coupe,4,151.0,88,2740,16.0,1977,usa,False,9.6
-toyota corolla liftback,toyota,corolla liftback,4,97.0,75,2265,18.2,1977,japan,False,9.05
-ford mustang ii 2+2,ford,mustang ii 2+2,4,140.0,89,2755,15.8,1977,usa,False,9.22
-chevrolet chevette,chevrolet,chevette,4,98.0,63,2051,17.0,1977,usa,False,7.71
-dodge colt m/m,dodge,colt m/m,4,98.0,83,2075,15.9,1977,usa,False,7.02
-subaru dl,subaru,dl,4,97.0,67,1985,16.4,1977,japan,False,7.84
-volkswagen dasher,volkswagen,dasher,4,97.0,78,2190,14.1,1977,europe,False,7.71
-datsun 810,datsun,810,6,146.0,97,2815,14.5,1977,japan,False,10.69
-bmw 320i,bmw,320i,4,121.0,110,2600,12.8,1977,europe,False,10.94
-mazda rx-4,mazda,rx-4,3,80.0,110,2720,13.5,1977,japan,False,10.94
-volkswagen rabbit custom diesel,volkswagen,rabbit custom diesel,4,90.0,48,1985,21.5,1978,europe,False,5.46
-ford fiesta,ford,fiesta,4,98.0,66,1800,14.4,1978,usa,False,6.52
-mazda glc deluxe,mazda,glc deluxe,4,78.0,52,1985,19.4,1978,japan,False,7.17
-datsun b210 gx,datsun,b210 gx,4,85.0,70,2070,18.6,1978,japan,False,5.97
-honda civic cvcc,honda,civic cvcc,4,91.0,60,1800,16.4,1978,japan,False,6.52
-oldsmobile cutlass salon brougham,oldsmobile,cutlass salon brougham,8,260.0,110,3365,15.5,1978,usa,False,11.82
-dodge diplomat,dodge,diplomat,8,318.0,140,3735,13.2,1978,usa,False,12.12
-mercury monarch ghia,mercury,monarch ghia,8,302.0,139,3570,12.8,1978,usa,False,11.64
-pontiac phoenix lj,pontiac,phoenix lj,6,231.0,105,3535,19.2,1978,usa,False,12.25
-chevrolet malibu,chevrolet,malibu,6,200.0,95,3155,18.2,1978,usa,False,11.47
-ford fairmont (auto),ford,fairmont (auto),6,200.0,85,2965,15.8,1978,usa,False,11.64
-ford fairmont (man),ford,fairmont (man),4,140.0,88,2720,15.4,1978,usa,False,9.37
-plymouth volare,plymouth,volare,6,225.0,100,3430,17.2,1978,usa,False,11.47
-amc concord,amc,concord,6,232.0,90,3210,17.2,1978,usa,False,12.12
-buick century special,buick,century special,6,231.0,105,3380,15.8,1978,usa,False,11.42
-mercury zephyr,mercury,zephyr,6,200.0,85,3070,16.7,1978,usa,False,11.31
-dodge aspen,dodge,aspen,6,225.0,110,3620,18.7,1978,usa,False,12.65
-amc concord d/l,amc,concord d/l,6,258.0,120,3410,15.1,1978,usa,False,13.0
-chevrolet monte carlo landau,chevrolet,monte carlo landau,8,305.0,145,3425,13.2,1978,usa,False,12.25
-buick regal sport coupe (turbo),buick,regal sport coupe (turbo),6,231.0,165,3445,13.4,1978,usa,False,13.29
-ford futura,ford,futura,8,302.0,139,3205,11.2,1978,usa,False,13.0
-dodge magnum xe,dodge,magnum xe,8,318.0,140,4080,13.7,1978,usa,False,13.44
-chevrolet chevette,chevrolet,chevette,4,98.0,68,2155,16.5,1978,usa,False,7.84
-toyota corona,toyota,corona,4,134.0,95,2560,14.2,1978,japan,False,8.55
-datsun 510,datsun,510,4,119.0,97,2300,14.7,1978,japan,False,8.65
-dodge omni,dodge,omni,4,105.0,75,2230,14.5,1978,usa,False,7.61
-toyota celica gt liftback,toyota,celica gt liftback,4,134.0,95,2515,14.8,1978,japan,False,11.15
-plymouth sapporo,plymouth,sapporo,4,156.0,105,2745,16.7,1978,usa,False,10.14
-oldsmobile starfire sx,oldsmobile,starfire sx,4,151.0,85,2855,17.6,1978,usa,False,9.88
-datsun 200-sx,datsun,200-sx,4,119.0,97,2405,14.9,1978,japan,False,9.84
-audi 5000,audi,5000,5,131.0,103,2830,15.9,1978,europe,False,11.59
-volvo 264gl,volvo,264gl,6,163.0,125,3140,13.6,1978,europe,False,13.84
-saab 99gle,saab,99gle,4,121.0,115,2795,15.7,1978,europe,False,10.89
-peugeot 604sl,peugeot,604sl,6,163.0,133,3410,15.8,1978,europe,False,14.52
-volkswagen scirocco,volkswagen,scirocco,4,89.0,71,1990,14.9,1978,europe,False,7.47
-honda accord lx,honda,accord lx,4,98.0,68,2135,16.6,1978,japan,False,7.97
-pontiac lemans v6,pontiac,lemans v6,6,231.0,115,3245,15.4,1979,usa,False,10.94
-mercury zephyr 6,mercury,zephyr 6,6,200.0,85,2990,18.2,1979,usa,False,11.88
-ford fairmont 4,ford,fairmont 4,4,140.0,88,2890,17.3,1979,usa,False,10.55
-amc concord dl 6,amc,concord dl 6,6,232.0,90,3265,18.2,1979,usa,False,11.64
-dodge aspen 6,dodge,aspen 6,6,225.0,110,3360,16.6,1979,usa,False,11.42
-chevrolet caprice classic,chevrolet,caprice classic,8,305.0,130,3840,15.4,1979,usa,False,13.84
-ford ltd landau,ford,ltd landau,8,302.0,129,3725,13.4,1979,usa,False,13.36
-mercury grand marquis,mercury,grand marquis,8,351.0,138,3955,13.2,1979,usa,False,14.26
-dodge st. regis,dodge,st. regis,8,318.0,135,3830,15.2,1979,usa,False,12.92
-buick estate wagon (sw),buick,estate wagon (sw),8,350.0,155,4360,14.9,1979,usa,False,13.92
-ford country squire (sw),ford,country squire (sw),8,351.0,142,4054,14.3,1979,usa,False,15.18
-chevrolet malibu classic (sw),chevrolet,malibu classic (sw),8,267.0,125,3605,15.0,1979,usa,False,12.25
-chrysler lebaron town @ country (sw),chrysler,lebaron town @ country (sw),8,360.0,150,3940,13.0,1979,usa,False,12.71
-volkswagen rabbit custom,volkswagen,rabbit custom,4,89.0,71,1925,14.0,1979,europe,False,7.37
-mazda glc deluxe,mazda,glc deluxe,4,86.0,65,1975,15.2,1979,japan,False,6.9
-dodge colt hatchback custom,dodge,colt hatchback custom,4,98.0,80,1915,14.4,1979,usa,False,6.59
-amc spirit dl,amc,spirit dl,4,121.0,80,2670,15.0,1979,usa,False,8.58
-mercedes-benz 300d,mercedes-benz,300d,5,183.0,77,3530,20.1,1979,europe,False,9.26
-cadillac eldorado,cadillac,eldorado,8,350.0,125,3900,17.4,1979,usa,False,10.23
-peugeot 504,peugeot,504,4,141.0,71,3190,24.8,1979,europe,False,8.65
-oldsmobile cutlass salon brougham,oldsmobile,cutlass salon brougham,8,260.0,90,3420,22.2,1979,usa,False,9.84
-plymouth horizon,plymouth,horizon,4,105.0,70,2200,13.2,1979,usa,False,6.88
-plymouth horizon tc3,plymouth,horizon tc3,4,105.0,70,2150,14.9,1979,usa,False,6.82
-datsun 210,datsun,210,4,85.0,65,2020,19.2,1979,japan,False,7.4
-fiat strada custom,fiat,strada custom,4,91.0,69,2130,14.7,1979,europe,False,6.31
-buick skylark limited,buick,skylark limited,4,151.0,90,2670,16.0,1979,usa,False,8.28
-chevrolet citation,chevrolet,citation,6,173.0,115,2595,11.3,1979,usa,False,8.17
-oldsmobile omega brougham,oldsmobile,omega brougham,6,173.0,115,2700,12.9,1979,usa,False,8.78
-pontiac phoenix,pontiac,phoenix,4,151.0,90,2556,13.2,1979,usa,False,7.02
-volkswagen rabbit,volkswagen,rabbit,4,98.0,76,2144,14.7,1980,europe,False,5.67
-toyota corolla tercel,toyota,corolla tercel,4,89.0,60,1968,18.8,1980,japan,False,6.17
-chevrolet chevette,chevrolet,chevette,4,98.0,70,2120,15.5,1980,usa,False,7.33
-datsun 310,datsun,310,4,86.0,65,2019,16.4,1980,japan,False,6.32
-chevrolet citation,chevrolet,citation,4,151.0,90,2678,16.5,1980,usa,False,8.4
-ford fairmont,ford,fairmont,4,140.0,88,2870,18.1,1980,usa,False,8.91
-amc concord,amc,concord,4,151.0,90,3003,20.1,1980,usa,False,9.68
-dodge aspen,dodge,aspen,6,225.0,90,3381,18.7,1980,usa,False,12.31
-audi 4000,audi,4000,4,97.0,78,2188,15.8,1980,europe,False,6.86
-toyota corona liftback,toyota,corona liftback,4,134.0,90,2711,15.5,1980,japan,False,7.89
-mazda 626,mazda,626,4,120.0,75,2542,17.5,1980,japan,False,7.51
-datsun 510 hatchback,datsun,510 hatchback,4,119.0,92,2434,15.0,1980,japan,False,6.36
-toyota corolla,toyota,corolla,4,108.0,75,2265,15.2,1980,japan,False,7.3
-mazda glc,mazda,glc,4,86.0,65,2110,17.9,1980,japan,False,5.05
-dodge colt,dodge,colt,4,156.0,105,2800,14.4,1980,usa,False,8.43
-datsun 210,datsun,210,4,85.0,65,2110,19.2,1980,japan,False,5.77
-volkswagen rabbit c (diesel),volkswagen,rabbit c (diesel),4,90.0,48,2085,21.7,1980,europe,False,5.31
-volkswagen dasher (diesel),volkswagen,dasher (diesel),4,90.0,48,2335,23.7,1980,europe,False,5.42
-audi 5000s (diesel),audi,5000s (diesel),5,121.0,67,2950,19.9,1980,europe,False,6.46
-mercedes-benz 240d,mercedes-benz,240d,4,146.0,67,3250,21.8,1980,europe,False,7.84
-honda civic 1500 gl,honda,civic 1500 gl,4,91.0,67,1850,13.8,1980,japan,False,5.27
-renault lecar deluxe,renault,lecar deluxe,4,85.0,65,1835,17.3,1980,europe,True,5.75
-subaru dl,subaru,dl,4,97.0,67,2145,18.0,1980,japan,False,6.96
-volkswagen rabbit,volkswagen,rabbit,4,89.0,62,1845,15.3,1980,europe,False,7.89
-datsun 280-zx,datsun,280-zx,6,168.0,132,2910,11.4,1980,japan,False,7.19
-mazda rx-7 gs,mazda,rx-7 gs,3,70.0,100,2420,12.5,1980,japan,False,9.92
-triumph tr7 coupe,triumph,tr7 coupe,4,122.0,88,2500,15.1,1980,europe,False,6.72
-ford mustang cobra,ford,mustang cobra,4,140.0,92,2905,14.3,1980,usa,True,9.97
-honda accord,honda,accord,4,107.0,72,2290,17.0,1980,japan,False,7.26
-plymouth reliant,plymouth,reliant,4,135.0,84,2490,15.7,1981,usa,False,8.65
-buick skylark,buick,skylark,4,151.0,84,2635,16.4,1981,usa,False,8.84
-dodge aries wagon (sw),dodge,aries wagon (sw),4,156.0,92,2620,14.4,1981,usa,False,9.12
-chevrolet citation,chevrolet,citation,6,173.0,110,2725,12.6,1981,usa,False,10.01
-plymouth reliant,plymouth,reliant,4,135.0,84,2385,12.9,1981,usa,False,7.84
-toyota starlet,toyota,starlet,4,79.0,58,1755,16.9,1981,japan,False,6.02
-plymouth champ,plymouth,champ,4,86.0,64,1875,16.4,1981,usa,False,6.03
-honda civic 1300,honda,civic 1300,4,81.0,60,1760,16.1,1981,japan,False,6.7
-subaru,subaru,unknown,4,97.0,67,2065,17.8,1981,japan,False,7.28
-datsun 210 mpg,datsun,210 mpg,4,85.0,65,1975,19.4,1981,japan,False,6.36
-toyota tercel,toyota,tercel,4,89.0,62,2050,17.3,1981,japan,False,6.24
-mazda glc 4,mazda,glc 4,4,91.0,68,1985,16.0,1981,japan,False,6.9
-plymouth horizon 4,plymouth,horizon 4,4,105.0,63,2215,14.9,1981,usa,False,6.78
-ford escort 4w,ford,escort 4w,4,98.0,65,2045,16.2,1981,usa,False,6.84
-ford escort 2h,ford,escort 2h,4,98.0,65,2380,20.7,1981,usa,False,7.87
-volkswagen jetta,volkswagen,jetta,4,105.0,74,2190,14.2,1981,europe,False,7.13
-renault 18i,renault,18i,4,100.0,74,2320,15.8,1981,europe,True,6.82
-honda prelude,honda,prelude,4,107.0,75,2210,14.4,1981,japan,False,6.98
-toyota corolla,toyota,corolla,4,108.0,75,2350,16.8,1981,japan,False,7.26
-datsun 200sx,datsun,200sx,4,119.0,100,2615,14.8,1981,japan,False,7.15
-mazda 626,mazda,626,4,120.0,74,2635,18.3,1981,japan,False,7.44
-peugeot 505s turbo diesel,peugeot,505s turbo diesel,4,141.0,80,3230,20.4,1981,europe,False,8.37
-volvo diesel,volvo,diesel,6,145.0,76,3160,19.6,1981,europe,False,7.66
-toyota cressida,toyota,cressida,6,168.0,116,2900,12.6,1981,japan,False,9.26
-datsun 810 maxima,datsun,810 maxima,6,146.0,120,2930,13.8,1981,japan,False,9.72
-buick century,buick,century,6,231.0,110,3415,15.8,1981,usa,False,10.5
-oldsmobile cutlass ls,oldsmobile,cutlass ls,8,350.0,105,3725,19.0,1981,usa,False,8.84
-ford granada gl,ford,granada gl,6,200.0,88,3060,17.1,1981,usa,False,11.64
-chrysler lebaron salon,chrysler,lebaron salon,6,225.0,85,3465,16.6,1981,usa,False,13.36
-chevrolet cavalier,chevrolet,cavalier,4,112.0,88,2605,19.6,1982,usa,False,8.4
-chevrolet cavalier wagon,chevrolet,cavalier wagon,4,112.0,88,2640,18.6,1982,usa,False,8.71
-chevrolet cavalier 2-door,chevrolet,cavalier 2-door,4,112.0,88,2395,18.0,1982,usa,False,6.92
-pontiac j2000 se hatchback,pontiac,j2000 se hatchback,4,112.0,85,2575,16.2,1982,usa,False,7.59
-dodge aries se,dodge,aries se,4,135.0,84,2525,16.0,1982,usa,False,8.11
-pontiac phoenix,pontiac,phoenix,4,151.0,90,2735,18.0,1982,usa,False,8.71
-ford fairmont futura,ford,fairmont futura,4,140.0,92,2865,16.4,1982,usa,False,9.8
-amc concord dl,amc,concord dl,4,151.0,96,3035,20.5,1982,usa,True,10.23
-volkswagen rabbit l,volkswagen,rabbit l,4,105.0,74,1980,15.3,1982,europe,False,6.53
-mazda glc custom l,mazda,glc custom l,4,91.0,68,2025,18.2,1982,japan,False,6.36
-mazda glc custom,mazda,glc custom,4,91.0,68,1970,17.6,1982,japan,False,7.59
-plymouth horizon miser,plymouth,horizon miser,4,105.0,63,2125,14.7,1982,usa,False,6.19
-mercury lynx l,mercury,lynx l,4,98.0,70,2125,17.3,1982,usa,False,6.53
-nissan stanza xe,nissan,stanza xe,4,120.0,88,2160,14.5,1982,japan,False,6.53
-honda accord,honda,accord,4,107.0,75,2205,14.5,1982,japan,False,6.53
-toyota corolla,toyota,corolla,4,108.0,70,2245,16.9,1982,japan,False,6.92
-honda civic,honda,civic,4,91.0,67,1965,15.0,1982,japan,False,6.19
-honda civic (auto),honda,civic (auto),4,91.0,67,1965,15.7,1982,japan,False,7.35
-datsun 310 gx,datsun,310 gx,4,91.0,67,1995,16.2,1982,japan,False,6.19
-buick century limited,buick,century limited,6,181.0,110,2945,16.4,1982,usa,False,9.41
-oldsmobile cutlass ciera (diesel),oldsmobile,cutlass ciera (diesel),6,262.0,85,3015,17.0,1982,usa,False,6.19
-chrysler lebaron medallion,chrysler,lebaron medallion,4,156.0,92,2585,14.5,1982,usa,False,9.05
-ford granada l,ford,granada l,6,232.0,112,2835,14.7,1982,usa,False,10.69
-toyota celica gt,toyota,celica gt,4,144.0,96,2665,13.9,1982,japan,False,7.35
-dodge charger 2.2,dodge,charger 2.2,4,135.0,84,2370,13.0,1982,usa,False,6.53
-chevrolet camaro,chevrolet,camaro,4,151.0,90,2950,17.3,1982,usa,False,8.71
-ford mustang gl,ford,mustang gl,4,140.0,86,2790,15.6,1982,usa,False,8.71
-volkswagen pickup,volkswagen,pickup,4,97.0,52,2130,24.6,1982,europe,False,5.35
-dodge rampage,dodge,rampage,4,135.0,84,2295,11.6,1982,usa,False,7.35
-ford ranger,ford,ranger,4,120.0,79,2625,18.6,1982,usa,False,8.4
-chevrolet s-10,chevrolet,s-10,4,119.0,82,2720,19.4,1982,usa,False,7.59
+chevrolet chevelle malibu,chevrolet,chevelle malibu,8,307.0,130,1589.39,12.0,1970,usa,False,13.07
+buick skylark 320,buick,skylark 320,8,350.0,165,1675.12,11.5,1970,usa,False,15.68
+plymouth satellite,plymouth,satellite,8,318.0,150,1558.54,11.0,1970,usa,False,13.07
+amc rebel sst,amc,rebel sst,8,304.0,150,1557.18,12.0,1970,usa,False,14.7
+ford torino,ford,torino,8,302.0,140,1564.44,10.5,1970,usa,False,13.84
+ford galaxie 500,ford,galaxie 500,8,429.0,198,1969.04,10.0,1970,usa,False,15.68
+chevrolet impala,chevrolet,impala,8,454.0,220,1974.94,9.0,1970,usa,False,16.8
+plymouth fury iii,plymouth,fury iii,8,440.0,215,1955.89,8.5,1970,usa,False,16.8
+pontiac catalina,pontiac,catalina,8,455.0,225,2007.15,10.0,1970,usa,False,16.8
+amc ambassador dpl,amc,ambassador dpl,8,390.0,190,1746.33,8.5,1970,usa,False,15.68
+dodge challenger se,dodge,challenger se,8,383.0,170,1616.15,10.0,1970,usa,False,15.68
+plymouth 'cuda 340,plymouth,'cuda 340,8,340.0,160,1637.01,8.0,1970,usa,False,16.8
+chevrolet monte carlo,chevrolet,monte carlo,8,400.0,150,1705.96,9.5,1970,usa,False,15.68
+buick estate wagon (sw),buick,estate wagon (sw),8,455.0,225,1399.79,10.0,1970,usa,False,16.8
+toyota corona mark ii,toyota,corona mark ii,4,113.0,95,1075.92,15.0,1970,japan,False,9.8
+plymouth duster,plymouth,duster,6,198.0,95,1285.03,15.5,1970,usa,False,10.69
+amc hornet,amc,hornet,6,199.0,97,1258.27,15.5,1970,usa,False,13.07
+ford maverick,ford,maverick,6,200.0,85,1173.44,16.0,1970,usa,False,11.2
+datsun pl510,datsun,pl510,4,97.0,88,966.15,14.5,1970,japan,False,8.71
+volkswagen 1131 deluxe sedan,volkswagen,1131 deluxe sedan,4,97.0,46,832.34,20.5,1970,europe,False,9.05
+peugeot 504,peugeot,504,4,110.0,87,1212.0,17.5,1970,europe,False,9.41
+audi 100 ls,audi,100 ls,4,107.0,90,1102.23,14.5,1970,europe,False,9.8
+saab 99e,saab,99e,4,104.0,95,1077.28,17.5,1970,europe,False,9.41
+bmw 2002,bmw,2002,4,121.0,113,1013.33,12.5,1970,europe,False,9.05
+amc gremlin,amc,gremlin,6,199.0,90,1201.11,15.0,1970,usa,False,11.2
+ford f250,ford,f250,8,360.0,215,2093.33,14.0,1970,usa,False,23.52
+chevrolet c20,chevrolet,c20,8,307.0,200,1984.92,15.0,1970,usa,False,23.52
+dodge d200,dodge,d200,8,318.0,210,1987.64,13.5,1970,usa,False,21.38
+international 1200d,international,1200d,8,304.0,193,2146.4,18.5,1970,usa,False,26.13
+datsun pl510,datsun,pl510,4,97.0,88,966.15,14.5,1971,japan,False,8.71
+chevrolet vega 2300,chevrolet,vega 2300,4,140.0,90,1026.93,15.5,1971,usa,False,8.4
+toyota corona,toyota,corona,4,113.0,95,1010.6,14.0,1971,japan,False,9.41
+ford pinto,ford,pinto,4,98.0,71,928.05,19.0,1971,usa,True,9.41
+amc gremlin,amc,gremlin,6,232.0,100,1194.76,13.0,1971,usa,False,12.38
+plymouth satellite custom,plymouth,satellite custom,6,225.0,105,1559.9,15.5,1971,usa,False,14.7
+chevrolet chevelle malibu,chevrolet,chevelle malibu,6,250.0,100,1510.01,15.5,1971,usa,False,13.84
+ford torino 500,ford,torino 500,6,250.0,88,1497.76,15.5,1971,usa,False,12.38
+amc matador,amc,matador,6,232.0,100,1491.41,15.5,1971,usa,False,13.07
+chevrolet impala,chevrolet,impala,8,350.0,165,1909.17,12.0,1971,usa,False,16.8
+pontiac catalina brougham,pontiac,catalina brougham,8,400.0,175,2024.84,11.5,1971,usa,False,16.8
+ford galaxie 500,ford,galaxie 500,8,351.0,153,1884.22,13.5,1971,usa,False,16.8
+plymouth fury iii,plymouth,fury iii,8,318.0,150,1857.91,13.0,1971,usa,False,16.8
+dodge monaco (sw),dodge,monaco (sw),8,383.0,180,2247.55,11.5,1971,usa,False,19.6
+ford country squire (sw),ford,country squire (sw),8,400.0,170,2152.75,12.0,1971,usa,False,18.09
+pontiac safari (sw),pontiac,safari (sw),8,400.0,175,2331.46,12.0,1971,usa,False,18.09
+amc hornet sportabout (sw),amc,hornet sportabout (sw),6,258.0,110,1343.54,13.5,1971,usa,False,13.07
+chevrolet vega (sw),chevrolet,vega (sw),4,140.0,72,1092.25,19.0,1971,usa,False,10.69
+pontiac firebird,pontiac,firebird,6,250.0,100,1488.69,15.0,1971,usa,False,12.38
+ford mustang,ford,mustang,6,250.0,88,1423.83,14.5,1971,usa,False,13.07
+mercury capri 2000,mercury,capri 2000,4,122.0,86,1006.98,14.0,1971,usa,False,10.23
+opel 1900,opel,1900,4,116.0,90,962.98,14.0,1971,europe,False,8.4
+peugeot 304,peugeot,304,4,79.0,70,940.75,19.5,1971,europe,False,7.84
+fiat 124b,fiat,124b,4,88.0,76,936.67,14.5,1971,europe,False,7.84
+toyota corolla 1200,toyota,corolla 1200,4,71.0,65,804.22,19.0,1971,japan,False,7.59
+datsun 1200,datsun,1200,4,72.0,69,731.64,18.0,1971,japan,False,6.72
+volkswagen model 111,volkswagen,model 111,4,97.0,60,831.89,19.0,1971,europe,False,8.71
+plymouth cricket,plymouth,cricket,4,91.0,70,886.77,20.5,1971,usa,False,9.05
+toyota corona hardtop,toyota,corona hardtop,4,113.0,95,1033.28,15.5,1972,japan,False,9.8
+dodge colt hardtop,dodge,colt hardtop,4,97.5,80,964.34,17.0,1972,usa,False,9.41
+volkswagen type 3,volkswagen,type 3,4,97.0,54,1022.4,23.5,1972,europe,False,10.23
+chevrolet vega,chevrolet,vega,4,140.0,90,1092.25,19.5,1972,usa,False,11.76
+ford pinto runabout,ford,pinto runabout,4,122.0,86,1009.7,16.5,1972,usa,False,11.2
+chevrolet impala,chevrolet,impala,8,350.0,165,1938.65,12.0,1972,usa,False,18.09
+pontiac catalina,pontiac,catalina,8,400.0,175,1989.0,12.0,1972,usa,False,16.8
+plymouth fury iii,plymouth,fury iii,8,318.0,150,1875.6,13.5,1972,usa,False,15.68
+ford galaxie 500,ford,galaxie 500,8,351.0,153,1872.88,13.0,1972,usa,False,16.8
+amc ambassador sst,amc,ambassador sst,8,304.0,150,1665.59,11.5,1972,usa,False,13.84
+mercury marquis,mercury,marquis,8,429.0,208,2101.49,11.0,1972,usa,False,21.38
+buick lesabre custom,buick,lesabre custom,8,350.0,155,2042.07,13.5,1972,usa,False,18.09
+oldsmobile delta 88 royale,oldsmobile,delta 88 royale,8,350.0,160,2021.21,13.5,1972,usa,False,19.6
+chrysler newport royal,chrysler,newport royal,8,400.0,190,2005.79,12.5,1972,usa,False,18.09
+mazda rx2 coupe,mazda,rx2 coupe,3,70.0,97,1056.87,13.5,1972,japan,False,12.38
+amc matador (sw),amc,matador (sw),8,304.0,150,1765.38,12.5,1972,usa,False,15.68
+chevrolet chevelle concours (sw),chevrolet,chevelle concours (sw),8,307.0,130,1858.82,14.0,1972,usa,False,18.09
+ford gran torino (sw),ford,gran torino (sw),8,302.0,140,1947.73,16.0,1972,usa,False,18.09
+plymouth satellite custom (sw),plymouth,satellite custom (sw),8,318.0,150,1849.3,14.0,1972,usa,False,16.8
+volvo 145e (sw),volvo,145e (sw),4,121.0,112,1330.39,14.5,1972,europe,False,13.07
+volkswagen 411 (sw),volkswagen,411 (sw),4,121.0,76,1138.97,18.0,1972,europe,False,10.69
+peugeot 504 (sw),peugeot,504 (sw),4,120.0,87,1351.25,19.5,1972,europe,False,11.2
+renault 12 (sw),renault,12 (sw),4,96.0,69,992.91,18.0,1972,europe,False,9.05
+ford pinto (sw),ford,pinto (sw),4,122.0,86,1086.35,16.0,1972,usa,False,10.69
+datsun 510 (sw),datsun,510 (sw),4,97.0,92,1037.82,17.0,1972,japan,False,8.4
+toyota corona mark ii (sw),toyota,corona mark ii (sw),4,120.0,97,1136.7,14.5,1972,japan,False,10.23
+dodge colt (sw),dodge,colt (sw),4,98.0,80,981.57,15.0,1972,usa,False,8.4
+toyota corolla 1600 (sw),toyota,corolla 1600 (sw),4,97.0,88,952.54,16.5,1972,japan,False,8.71
+buick century 350,buick,century 350,8,350.0,175,1859.73,13.0,1973,usa,False,18.09
+amc matador,amc,matador,8,304.0,150,1665.59,11.5,1973,usa,False,16.8
+chevrolet malibu,chevrolet,malibu,8,350.0,145,1808.93,13.0,1973,usa,False,18.09
+ford gran torino,ford,gran torino,8,302.0,137,1833.42,14.5,1973,usa,False,16.8
+dodge coronet custom,dodge,coronet custom,8,318.0,150,1713.22,12.5,1973,usa,False,15.68
+mercury marquis brougham,mercury,marquis brougham,8,429.0,198,2246.19,11.5,1973,usa,False,19.6
+chevrolet caprice classic,chevrolet,caprice classic,8,400.0,150,2024.84,12.0,1973,usa,False,18.09
+ford ltd,ford,ltd,8,351.0,158,1979.02,13.0,1973,usa,False,18.09
+plymouth fury gran sedan,plymouth,fury gran sedan,8,318.0,150,1921.87,14.5,1973,usa,False,16.8
+chrysler new yorker brougham,chrysler,new yorker brougham,8,440.0,215,2147.76,11.0,1973,usa,False,18.09
+buick electra 225 custom,buick,electra 225 custom,8,455.0,225,2245.74,11.0,1973,usa,False,19.6
+amc ambassador brougham,amc,ambassador brougham,8,360.0,175,1733.18,11.0,1973,usa,False,18.09
+plymouth valiant,plymouth,valiant,6,225.0,105,1415.66,16.5,1973,usa,False,13.07
+chevrolet nova custom,chevrolet,nova custom,6,250.0,100,1486.88,18.0,1973,usa,False,14.7
+amc hornet,amc,hornet,6,232.0,100,1335.83,16.0,1973,usa,False,13.07
+ford maverick,ford,maverick,6,250.0,88,1370.3,16.5,1973,usa,False,13.07
+plymouth duster,plymouth,duster,6,198.0,95,1317.23,16.0,1973,usa,False,10.23
+volkswagen super beetle,volkswagen,super beetle,4,97.0,46,884.51,21.0,1973,europe,False,9.05
+chevrolet impala,chevrolet,impala,8,400.0,150,2266.6,14.0,1973,usa,False,21.38
+ford country,ford,country,8,400.0,167,2225.32,12.5,1973,usa,False,19.6
+plymouth custom suburb,plymouth,custom suburb,8,360.0,170,2111.02,13.0,1973,usa,False,18.09
+oldsmobile vista cruiser,oldsmobile,vista cruiser,8,350.0,180,2040.71,12.5,1973,usa,False,19.6
+amc gremlin,amc,gremlin,6,232.0,100,1265.07,15.0,1973,usa,False,13.07
+toyota carina,toyota,carina,4,97.0,88,1033.74,19.0,1973,japan,False,11.76
+chevrolet vega,chevrolet,vega,4,140.0,72,1089.08,19.5,1973,usa,False,11.2
+datsun 610,datsun,610,4,108.0,94,1079.1,16.5,1973,japan,False,10.69
+mazda rx3,mazda,rx3,3,70.0,90,963.43,13.5,1973,japan,False,13.07
+ford pinto,ford,pinto,4,122.0,85,1047.8,18.5,1973,usa,False,12.38
+mercury capri v6,mercury,capri v6,6,155.0,107,1121.28,14.0,1973,usa,False,11.2
+fiat 124 sport coupe,fiat,124 sport coupe,4,98.0,90,1027.39,15.5,1973,europe,False,9.05
+chevrolet monte carlo s,chevrolet,monte carlo s,8,350.0,145,1851.56,13.0,1973,usa,False,15.68
+pontiac grand prix,pontiac,grand prix,8,400.0,230,1940.47,9.5,1973,usa,False,14.7
+fiat 128,fiat,128,4,68.0,49,846.86,19.5,1973,europe,False,8.11
+opel manta,opel,manta,4,116.0,75,978.85,15.5,1973,europe,False,9.8
+audi 100ls,audi,100ls,4,114.0,91,1171.18,14.0,1973,europe,False,11.76
+volvo 144ea,volvo,144ea,4,121.0,112,1300.9,15.5,1973,europe,False,12.38
+dodge dart custom,dodge,dart custom,8,318.0,150,1541.76,11.0,1973,usa,False,15.68
+saab 99le,saab,99le,4,121.0,110,1206.56,14.0,1973,europe,False,9.8
+toyota mark ii,toyota,mark ii,6,156.0,122,1273.23,13.5,1973,japan,False,11.76
+oldsmobile omega,oldsmobile,omega,8,350.0,180,1661.96,11.0,1973,usa,False,21.38
+plymouth duster,plymouth,duster,6,198.0,95,1407.04,16.5,1974,usa,False,11.76
+ford maverick,ford,maverick,6,200.0,104,1304.08,17.0,1974,usa,True,11.2
+amc hornet,amc,hornet,6,232.0,100,1315.87,16.0,1974,usa,False,12.38
+chevrolet nova,chevrolet,nova,6,250.0,100,1513.18,17.0,1974,usa,False,15.68
+datsun b210,datsun,b210,4,79.0,67,884.51,19.0,1974,japan,False,7.59
+ford pinto,ford,pinto,4,122.0,80,1111.75,16.5,1974,usa,False,9.05
+toyota corolla 1200,toyota,corolla 1200,4,71.0,65,832.8,21.0,1974,japan,False,7.35
+chevrolet vega,chevrolet,vega,4,140.0,75,1153.03,17.0,1974,usa,False,9.41
+chevrolet chevelle malibu classic,chevrolet,chevelle malibu classic,6,250.0,100,1715.03,17.0,1974,usa,False,14.7
+amc matador,amc,matador,6,258.0,110,1647.45,18.0,1974,usa,False,14.7
+plymouth satellite sebring,plymouth,satellite sebring,6,225.0,105,1638.83,16.5,1974,usa,False,13.07
+ford gran torino,ford,gran torino,8,302.0,140,1878.33,14.0,1974,usa,False,14.7
+buick century luxus (sw),buick,century luxus (sw),8,350.0,150,2131.43,14.5,1974,usa,False,18.09
+dodge coronet custom (sw),dodge,coronet custom (sw),8,318.0,150,2021.66,13.5,1974,usa,False,16.8
+ford gran torino (sw),ford,gran torino (sw),8,302.0,140,2103.76,16.0,1974,usa,False,16.8
+amc matador (sw),amc,matador (sw),8,304.0,150,1930.94,15.5,1974,usa,False,16.8
+audi fox,audi,fox,4,98.0,83,1006.52,16.5,1974,europe,False,8.11
+volkswagen dasher,volkswagen,dasher,4,79.0,67,890.4,15.5,1974,europe,False,9.05
+opel manta,opel,manta,4,97.0,78,1043.26,14.5,1974,europe,False,9.05
+toyota corona,toyota,corona,4,76.0,52,747.97,16.5,1974,japan,False,7.59
+datsun 710,datsun,710,4,83.0,61,908.55,19.0,1974,japan,False,7.35
+dodge colt,dodge,colt,4,90.0,75,963.88,14.5,1974,usa,False,8.4
+fiat 128,fiat,128,4,90.0,75,956.17,15.5,1974,europe,False,9.8
+fiat 124 tc,fiat,124 tc,4,116.0,75,1018.77,14.0,1974,europe,False,9.05
+honda civic,honda,civic,4,120.0,97,1128.99,15.0,1974,japan,False,9.8
+subaru,subaru,unknown,4,108.0,93,1084.54,15.5,1974,japan,False,9.05
+fiat x1.9,fiat,x1.9,4,79.0,67,907.18,16.0,1974,europe,False,7.59
+plymouth valiant custom,plymouth,valiant custom,6,225.0,95,1480.53,16.0,1975,usa,False,12.38
+chevrolet nova,chevrolet,nova,6,250.0,105,1568.98,16.0,1975,usa,False,13.07
+mercury monarch,mercury,monarch,6,250.0,72,1556.73,21.0,1975,usa,False,15.68
+ford maverick,ford,maverick,6,250.0,72,1432.44,19.5,1975,usa,False,15.68
+pontiac catalina,pontiac,catalina,8,400.0,170,2117.37,11.5,1975,usa,False,14.7
+chevrolet bel air,chevrolet,bel air,8,350.0,145,2013.95,14.0,1975,usa,False,15.68
+plymouth grand fury,plymouth,grand fury,8,318.0,150,2040.26,14.5,1975,usa,False,14.7
+ford ltd,ford,ltd,8,351.0,148,2112.38,13.5,1975,usa,False,16.8
+buick century,buick,century,6,231.0,110,1772.19,21.0,1975,usa,False,13.84
+chevrolet chevelle malibu,chevrolet,chevelle malibu,6,250.0,105,1767.65,18.5,1975,usa,False,14.7
+amc matador,amc,matador,6,258.0,110,1691.9,19.0,1975,usa,False,15.68
+plymouth fury,plymouth,fury,6,225.0,95,1716.85,19.0,1975,usa,False,13.07
+buick skyhawk,buick,skyhawk,6,231.0,110,1378.47,15.0,1975,usa,False,11.2
+chevrolet monza 2+2,chevrolet,monza 2+2,8,262.0,110,1461.02,13.5,1975,usa,False,11.76
+ford mustang ii,ford,mustang ii,8,302.0,129,1437.43,12.0,1975,usa,False,18.09
+toyota corolla,toyota,corolla,4,97.0,75,984.75,16.0,1975,japan,False,8.11
+ford pinto,ford,pinto,4,140.0,83,1197.03,17.0,1975,usa,False,10.23
+amc gremlin,amc,gremlin,6,232.0,100,1321.77,16.0,1975,usa,False,11.76
+pontiac astro,pontiac,astro,4,140.0,78,1175.71,18.5,1975,usa,False,10.23
+toyota corona,toyota,corona,4,134.0,96,1225.61,13.5,1975,japan,False,9.8
+volkswagen dasher,volkswagen,dasher,4,90.0,71,1008.34,16.5,1975,europe,False,9.41
+datsun 710,datsun,710,4,119.0,97,1154.39,17.0,1975,japan,False,9.8
+ford pinto,ford,pinto,6,171.0,97,1353.52,14.5,1975,usa,False,13.07
+volkswagen rabbit,volkswagen,rabbit,4,90.0,70,878.61,14.0,1975,europe,False,8.11
+amc pacer,amc,pacer,6,232.0,90,1456.49,17.0,1975,usa,False,12.38
+audi 100ls,audi,100ls,4,115.0,95,1221.98,15.0,1975,europe,False,10.23
+peugeot 504,peugeot,504,4,120.0,88,1341.27,17.0,1975,europe,False,10.23
+volvo 244dl,volvo,244dl,4,121.0,98,1335.83,14.5,1975,europe,False,10.69
+saab 99le,saab,99le,4,121.0,115,1211.55,13.5,1975,europe,False,9.41
+honda civic cvcc,honda,civic cvcc,4,91.0,53,814.2,17.5,1975,japan,False,7.13
+fiat 131,fiat,131,4,107.0,86,1117.65,15.5,1976,europe,False,8.4
+opel 1900,opel,1900,4,116.0,81,1006.98,16.9,1976,europe,False,9.41
+mercury capri ii,mercury,capri ii,4,140.0,92,1166.64,14.9,1976,usa,False,9.41
+dodge colt,dodge,colt,4,98.0,79,1022.85,17.7,1976,usa,False,9.05
+renault 12tl,renault,12tl,4,101.0,83,998.81,15.3,1976,europe,False,8.71
+chevrolet chevelle malibu classic,chevrolet,chevelle malibu classic,8,305.0,140,1911.89,13.0,1976,usa,False,13.44
+dodge coronet brougham,dodge,coronet brougham,8,318.0,150,1900.55,13.0,1976,usa,False,14.7
+amc matador,amc,matador,8,304.0,120,1797.13,13.9,1976,usa,False,15.18
+ford gran torino,ford,gran torino,8,351.0,152,1911.89,12.8,1976,usa,False,16.22
+plymouth valiant,plymouth,valiant,6,225.0,100,1466.46,15.4,1976,usa,False,10.69
+chevrolet nova,chevrolet,nova,6,250.0,105,1520.9,14.5,1976,usa,False,10.69
+ford maverick,ford,maverick,6,200.0,81,1366.22,17.6,1976,usa,False,9.8
+amc hornet,amc,hornet,6,232.0,90,1399.33,17.6,1976,usa,False,10.45
+chevrolet chevette,chevrolet,chevette,4,85.0,52,923.06,22.2,1976,usa,False,8.11
+chevrolet woody,chevrolet,woody,4,98.0,60,981.57,22.1,1976,usa,False,9.6
+volkswagen rabbit,volkswagen,rabbit,4,90.0,70,878.61,14.2,1976,europe,False,8.11
+honda civic,honda,civic,4,91.0,53,814.2,17.4,1976,japan,False,7.13
+dodge aspen se,dodge,aspen se,6,225.0,100,1656.07,17.7,1976,usa,False,11.76
+ford granada ghia,ford,granada ghia,6,250.0,78,1621.14,21.0,1976,usa,False,13.07
+pontiac ventura sj,pontiac,ventura sj,6,250.0,110,1653.34,16.2,1976,usa,False,12.71
+amc pacer d/l,amc,pacer d/l,6,258.0,95,1448.32,17.8,1976,usa,False,13.44
+volkswagen rabbit,volkswagen,rabbit,4,97.0,71,827.81,12.2,1976,europe,False,7.97
+datsun b-210,datsun,b-210,4,85.0,70,902.65,17.0,1976,japan,False,7.35
+toyota corolla,toyota,corolla,4,97.0,75,977.49,16.4,1976,japan,False,8.4
+ford pinto,ford,pinto,4,140.0,72,1163.46,13.6,1976,usa,False,8.88
+volvo 245,volvo,245,4,130.0,102,1428.82,15.7,1976,europe,False,11.76
+plymouth volare premier v8,plymouth,volare premier v8,8,318.0,150,1787.15,13.2,1976,usa,False,18.09
+peugeot 504,peugeot,504,4,120.0,88,1483.25,21.9,1976,europe,False,12.38
+toyota mark ii,toyota,mark ii,6,156.0,108,1329.03,15.5,1976,japan,False,12.38
+mercedes-benz 280s,mercedes-benz,280s,6,168.0,120,1732.72,16.7,1976,europe,False,14.26
+cadillac seville,cadillac,seville,8,350.0,180,1986.73,12.1,1976,usa,False,14.26
+chevrolet c10,chevrolet,c10,8,350.0,145,1839.32,12.0,1976,usa,False,18.09
+ford f108,ford,f108,8,302.0,130,1755.4,15.0,1976,usa,False,18.09
+dodge d100,dodge,d100,8,318.0,150,1703.24,14.0,1976,usa,False,18.09
+honda accord cvcc,honda,accord cvcc,4,98.0,68,927.6,18.5,1977,japan,False,7.47
+buick opel isuzu deluxe,buick,opel isuzu deluxe,4,111.0,80,977.49,14.8,1977,usa,False,7.84
+renault 5 gtl,renault,5 gtl,4,79.0,58,827.81,18.6,1977,europe,False,6.53
+plymouth arrow gs,plymouth,arrow gs,4,122.0,96,1043.26,15.5,1977,usa,False,9.22
+datsun f-10 hatchback,datsun,f-10 hatchback,4,85.0,70,882.24,16.8,1977,japan,False,7.02
+chevrolet caprice classic,chevrolet,caprice classic,8,305.0,145,1759.94,12.5,1977,usa,False,13.44
+oldsmobile cutlass supreme,oldsmobile,cutlass supreme,8,260.0,110,1841.59,19.0,1977,usa,False,13.84
+dodge monaco brougham,dodge,monaco brougham,8,318.0,145,1877.87,13.7,1977,usa,False,15.18
+mercury cougar brougham,mercury,cougar brougham,8,302.0,130,1948.18,14.9,1977,usa,False,15.68
+chevrolet concours,chevrolet,concours,6,250.0,110,1596.65,16.4,1977,usa,False,13.44
+buick skylark,buick,skylark,6,231.0,105,1553.55,16.9,1977,usa,False,11.47
+plymouth volare custom,plymouth,volare custom,6,225.0,100,1646.54,17.7,1977,usa,False,12.38
+ford granada,ford,granada,6,250.0,98,1598.91,19.0,1977,usa,False,12.71
+pontiac grand prix lj,pontiac,grand prix lj,8,400.0,180,1914.16,11.1,1977,usa,False,14.7
+chevrolet monte carlo landau,chevrolet,monte carlo landau,8,350.0,170,1889.21,11.4,1977,usa,False,15.18
+chrysler cordoba,chrysler,cordoba,8,400.0,190,1961.79,12.2,1977,usa,False,15.18
+ford thunderbird,ford,thunderbird,8,351.0,149,1966.32,14.5,1977,usa,False,14.7
+volkswagen rabbit custom,volkswagen,rabbit custom,4,97.0,78,879.97,14.5,1977,europe,False,8.11
+pontiac sunbird coupe,pontiac,sunbird coupe,4,151.0,88,1242.84,16.0,1977,usa,False,9.6
+toyota corolla liftback,toyota,corolla liftback,4,97.0,75,1027.39,18.2,1977,japan,False,9.05
+ford mustang ii 2+2,ford,mustang ii 2+2,4,140.0,89,1249.65,15.8,1977,usa,False,9.22
+chevrolet chevette,chevrolet,chevette,4,98.0,63,930.32,17.0,1977,usa,False,7.71
+dodge colt m/m,dodge,colt m/m,4,98.0,83,941.2,15.9,1977,usa,False,7.02
+subaru dl,subaru,dl,4,97.0,67,900.38,16.4,1977,japan,False,7.84
+volkswagen dasher,volkswagen,dasher,4,97.0,78,993.37,14.1,1977,europe,False,7.71
+datsun 810,datsun,810,6,146.0,97,1276.86,14.5,1977,japan,False,10.69
+bmw 320i,bmw,320i,4,121.0,110,1179.34,12.8,1977,europe,False,10.94
+mazda rx-4,mazda,rx-4,3,80.0,110,1233.77,13.5,1977,japan,False,10.94
+volkswagen rabbit custom diesel,volkswagen,rabbit custom diesel,4,90.0,48,900.38,21.5,1978,europe,False,5.46
+ford fiesta,ford,fiesta,4,98.0,66,816.47,14.4,1978,usa,False,6.52
+mazda glc deluxe,mazda,glc deluxe,4,78.0,52,900.38,19.4,1978,japan,False,7.17
+datsun b210 gx,datsun,b210 gx,4,85.0,70,938.94,18.6,1978,japan,False,5.97
+honda civic cvcc,honda,civic cvcc,4,91.0,60,816.47,16.4,1978,japan,False,6.52
+oldsmobile cutlass salon brougham,oldsmobile,cutlass salon brougham,8,260.0,110,1526.34,15.5,1978,usa,False,11.82
+dodge diplomat,dodge,diplomat,8,318.0,140,1694.17,13.2,1978,usa,False,12.12
+mercury monarch ghia,mercury,monarch ghia,8,302.0,139,1619.32,12.8,1978,usa,False,11.64
+pontiac phoenix lj,pontiac,phoenix lj,6,231.0,105,1603.45,19.2,1978,usa,False,12.25
+chevrolet malibu,chevrolet,malibu,6,200.0,95,1431.08,18.2,1978,usa,False,11.47
+ford fairmont (auto),ford,fairmont (auto),6,200.0,85,1344.9,15.8,1978,usa,False,11.64
+ford fairmont (man),ford,fairmont (man),4,140.0,88,1233.77,15.4,1978,usa,False,9.37
+plymouth volare,plymouth,volare,6,225.0,100,1555.82,17.2,1978,usa,False,11.47
+amc concord,amc,concord,6,232.0,90,1456.03,17.2,1978,usa,False,12.12
+buick century special,buick,century special,6,231.0,105,1533.14,15.8,1978,usa,False,11.42
+mercury zephyr,mercury,zephyr,6,200.0,85,1392.53,16.7,1978,usa,False,11.31
+dodge aspen,dodge,aspen,6,225.0,110,1642.0,18.7,1978,usa,False,12.65
+amc concord d/l,amc,concord d/l,6,258.0,120,1546.75,15.1,1978,usa,False,13.0
+chevrolet monte carlo landau,chevrolet,monte carlo landau,8,305.0,145,1553.55,13.2,1978,usa,False,12.25
+buick regal sport coupe (turbo),buick,regal sport coupe (turbo),6,231.0,165,1562.63,13.4,1978,usa,False,13.29
+ford futura,ford,futura,8,302.0,139,1453.76,11.2,1978,usa,False,13.0
+dodge magnum xe,dodge,magnum xe,8,318.0,140,1850.66,13.7,1978,usa,False,13.44
+chevrolet chevette,chevrolet,chevette,4,98.0,68,977.49,16.5,1978,usa,False,7.84
+toyota corona,toyota,corona,4,134.0,95,1161.2,14.2,1978,japan,False,8.55
+datsun 510,datsun,510,4,119.0,97,1043.26,14.7,1978,japan,False,8.65
+dodge omni,dodge,omni,4,105.0,75,1011.51,14.5,1978,usa,False,7.61
+toyota celica gt liftback,toyota,celica gt liftback,4,134.0,95,1140.78,14.8,1978,japan,False,11.15
+plymouth sapporo,plymouth,sapporo,4,156.0,105,1245.11,16.7,1978,usa,False,10.14
+oldsmobile starfire sx,oldsmobile,starfire sx,4,151.0,85,1295.01,17.6,1978,usa,False,9.88
+datsun 200-sx,datsun,200-sx,4,119.0,97,1090.89,14.9,1978,japan,False,9.84
+audi 5000,audi,5000,5,131.0,103,1283.67,15.9,1978,europe,False,11.59
+volvo 264gl,volvo,264gl,6,163.0,125,1424.28,13.6,1978,europe,False,13.84
+saab 99gle,saab,99gle,4,121.0,115,1267.79,15.7,1978,europe,False,10.89
+peugeot 604sl,peugeot,604sl,6,163.0,133,1546.75,15.8,1978,europe,False,14.52
+volkswagen scirocco,volkswagen,scirocco,4,89.0,71,902.65,14.9,1978,europe,False,7.47
+honda accord lx,honda,accord lx,4,98.0,68,968.42,16.6,1978,japan,False,7.97
+pontiac lemans v6,pontiac,lemans v6,6,231.0,115,1471.91,15.4,1979,usa,False,10.94
+mercury zephyr 6,mercury,zephyr 6,6,200.0,85,1356.24,18.2,1979,usa,False,11.88
+ford fairmont 4,ford,fairmont 4,4,140.0,88,1310.88,17.3,1979,usa,False,10.55
+amc concord dl 6,amc,concord dl 6,6,232.0,90,1480.98,18.2,1979,usa,False,11.64
+dodge aspen 6,dodge,aspen 6,6,225.0,110,1524.07,16.6,1979,usa,False,11.42
+chevrolet caprice classic,chevrolet,caprice classic,8,305.0,130,1741.79,15.4,1979,usa,False,13.84
+ford ltd landau,ford,ltd landau,8,302.0,129,1689.63,13.4,1979,usa,False,13.36
+mercury grand marquis,mercury,grand marquis,8,351.0,138,1793.96,13.2,1979,usa,False,14.26
+dodge st. regis,dodge,st. regis,8,318.0,135,1737.26,15.2,1979,usa,False,12.92
+buick estate wagon (sw),buick,estate wagon (sw),8,350.0,155,1977.66,14.9,1979,usa,False,13.92
+ford country squire (sw),ford,country squire (sw),8,351.0,142,1838.86,14.3,1979,usa,False,15.18
+chevrolet malibu classic (sw),chevrolet,malibu classic (sw),8,267.0,125,1635.2,15.0,1979,usa,False,12.25
+chrysler lebaron town @ country (sw),chrysler,lebaron town @ country (sw),8,360.0,150,1787.15,13.0,1979,usa,False,12.71
+volkswagen rabbit custom,volkswagen,rabbit custom,4,89.0,71,873.17,14.0,1979,europe,False,7.37
+mazda glc deluxe,mazda,glc deluxe,4,86.0,65,895.84,15.2,1979,japan,False,6.9
+dodge colt hatchback custom,dodge,colt hatchback custom,4,98.0,80,868.63,14.4,1979,usa,False,6.59
+amc spirit dl,amc,spirit dl,4,121.0,80,1211.09,15.0,1979,usa,False,8.58
+mercedes-benz 300d,mercedes-benz,300d,5,183.0,77,1601.18,20.1,1979,europe,False,9.26
+cadillac eldorado,cadillac,eldorado,8,350.0,125,1769.01,17.4,1979,usa,False,10.23
+peugeot 504,peugeot,504,4,141.0,71,1446.96,24.8,1979,europe,False,8.65
+oldsmobile cutlass salon brougham,oldsmobile,cutlass salon brougham,8,260.0,90,1551.29,22.2,1979,usa,False,9.84
+plymouth horizon,plymouth,horizon,4,105.0,70,997.9,13.2,1979,usa,False,6.88
+plymouth horizon tc3,plymouth,horizon tc3,4,105.0,70,975.22,14.9,1979,usa,False,6.82
+datsun 210,datsun,210,4,85.0,65,916.26,19.2,1979,japan,False,7.4
+fiat strada custom,fiat,strada custom,4,91.0,69,966.15,14.7,1979,europe,False,6.31
+buick skylark limited,buick,skylark limited,4,151.0,90,1211.09,16.0,1979,usa,False,8.28
+chevrolet citation,chevrolet,citation,6,173.0,115,1177.07,11.3,1979,usa,False,8.17
+oldsmobile omega brougham,oldsmobile,omega brougham,6,173.0,115,1224.7,12.9,1979,usa,False,8.78
+pontiac phoenix,pontiac,phoenix,4,151.0,90,1159.38,13.2,1979,usa,False,7.02
+volkswagen rabbit,volkswagen,rabbit,4,98.0,76,972.5,14.7,1980,europe,False,5.67
+toyota corolla tercel,toyota,corolla tercel,4,89.0,60,892.67,18.8,1980,japan,False,6.17
+chevrolet chevette,chevrolet,chevette,4,98.0,70,961.62,15.5,1980,usa,False,7.33
+datsun 310,datsun,310,4,86.0,65,915.8,16.4,1980,japan,False,6.32
+chevrolet citation,chevrolet,citation,4,151.0,90,1214.72,16.5,1980,usa,False,8.4
+ford fairmont,ford,fairmont,4,140.0,88,1301.81,18.1,1980,usa,False,8.91
+amc concord,amc,concord,4,151.0,90,1362.14,20.1,1980,usa,False,9.68
+dodge aspen,dodge,aspen,6,225.0,90,1533.6,18.7,1980,usa,False,12.31
+audi 4000,audi,4000,4,97.0,78,992.46,15.8,1980,europe,False,6.86
+toyota corona liftback,toyota,corona liftback,4,134.0,90,1229.69,15.5,1980,japan,False,7.89
+mazda 626,mazda,626,4,120.0,75,1153.03,17.5,1980,japan,False,7.51
+datsun 510 hatchback,datsun,510 hatchback,4,119.0,92,1104.04,15.0,1980,japan,False,6.36
+toyota corolla,toyota,corolla,4,108.0,75,1027.39,15.2,1980,japan,False,7.3
+mazda glc,mazda,glc,4,86.0,65,957.08,17.9,1980,japan,False,5.05
+dodge colt,dodge,colt,4,156.0,105,1270.06,14.4,1980,usa,False,8.43
+datsun 210,datsun,210,4,85.0,65,957.08,19.2,1980,japan,False,5.77
+volkswagen rabbit c (diesel),volkswagen,rabbit c (diesel),4,90.0,48,945.74,21.7,1980,europe,False,5.31
+volkswagen dasher (diesel),volkswagen,dasher (diesel),4,90.0,48,1059.14,23.7,1980,europe,False,5.42
+audi 5000s (diesel),audi,5000s (diesel),5,121.0,67,1338.1,19.9,1980,europe,False,6.46
+mercedes-benz 240d,mercedes-benz,240d,4,146.0,67,1474.18,21.8,1980,europe,False,7.84
+honda civic 1500 gl,honda,civic 1500 gl,4,91.0,67,839.15,13.8,1980,japan,False,5.27
+renault lecar deluxe,renault,lecar deluxe,4,85.0,65,832.34,17.3,1980,europe,True,5.75
+subaru dl,subaru,dl,4,97.0,67,972.96,18.0,1980,japan,False,6.96
+volkswagen rabbit,volkswagen,rabbit,4,89.0,62,836.88,15.3,1980,europe,False,7.89
+datsun 280-zx,datsun,280-zx,6,168.0,132,1319.95,11.4,1980,japan,False,7.19
+mazda rx-7 gs,mazda,rx-7 gs,3,70.0,100,1097.69,12.5,1980,japan,False,9.92
+triumph tr7 coupe,triumph,tr7 coupe,4,122.0,88,1133.98,15.1,1980,europe,False,6.72
+ford mustang cobra,ford,mustang cobra,4,140.0,92,1317.69,14.3,1980,usa,True,9.97
+honda accord,honda,accord,4,107.0,72,1038.73,17.0,1980,japan,False,7.26
+plymouth reliant,plymouth,reliant,4,135.0,84,1129.45,15.7,1981,usa,False,8.65
+buick skylark,buick,skylark,4,151.0,84,1195.22,16.4,1981,usa,False,8.84
+dodge aries wagon (sw),dodge,aries wagon (sw),4,156.0,92,1188.41,14.4,1981,usa,False,9.12
+chevrolet citation,chevrolet,citation,6,173.0,110,1236.04,12.6,1981,usa,False,10.01
+plymouth reliant,plymouth,reliant,4,135.0,84,1081.82,12.9,1981,usa,False,7.84
+toyota starlet,toyota,starlet,4,79.0,58,796.05,16.9,1981,japan,False,6.02
+plymouth champ,plymouth,champ,4,86.0,64,850.49,16.4,1981,usa,False,6.03
+honda civic 1300,honda,civic 1300,4,81.0,60,798.32,16.1,1981,japan,False,6.7
+subaru,subaru,unknown,4,97.0,67,936.67,17.8,1981,japan,False,7.28
+datsun 210 mpg,datsun,210 mpg,4,85.0,65,895.84,19.4,1981,japan,False,6.36
+toyota tercel,toyota,tercel,4,89.0,62,929.86,17.3,1981,japan,False,6.24
+mazda glc 4,mazda,glc 4,4,91.0,68,900.38,16.0,1981,japan,False,6.9
+plymouth horizon 4,plymouth,horizon 4,4,105.0,63,1004.71,14.9,1981,usa,False,6.78
+ford escort 4w,ford,escort 4w,4,98.0,65,927.6,16.2,1981,usa,False,6.84
+ford escort 2h,ford,escort 2h,4,98.0,65,1079.55,20.7,1981,usa,False,7.87
+volkswagen jetta,volkswagen,jetta,4,105.0,74,993.37,14.2,1981,europe,False,7.13
+renault 18i,renault,18i,4,100.0,74,1052.33,15.8,1981,europe,True,6.82
+honda prelude,honda,prelude,4,107.0,75,1002.44,14.4,1981,japan,False,6.98
+toyota corolla,toyota,corolla,4,108.0,75,1065.94,16.8,1981,japan,False,7.26
+datsun 200sx,datsun,200sx,4,119.0,100,1186.14,14.8,1981,japan,False,7.15
+mazda 626,mazda,626,4,120.0,74,1195.22,18.3,1981,japan,False,7.44
+peugeot 505s turbo diesel,peugeot,505s turbo diesel,4,141.0,80,1465.1,20.4,1981,europe,False,8.37
+volvo diesel,volvo,diesel,6,145.0,76,1433.35,19.6,1981,europe,False,7.66
+toyota cressida,toyota,cressida,6,168.0,116,1315.42,12.6,1981,japan,False,9.26
+datsun 810 maxima,datsun,810 maxima,6,146.0,120,1329.03,13.8,1981,japan,False,9.72
+buick century,buick,century,6,231.0,110,1549.02,15.8,1981,usa,False,10.5
+oldsmobile cutlass ls,oldsmobile,cutlass ls,8,350.0,105,1689.63,19.0,1981,usa,False,8.84
+ford granada gl,ford,granada gl,6,200.0,88,1387.99,17.1,1981,usa,False,11.64
+chrysler lebaron salon,chrysler,lebaron salon,6,225.0,85,1571.7,16.6,1981,usa,False,13.36
+chevrolet cavalier,chevrolet,cavalier,4,112.0,88,1181.61,19.6,1982,usa,False,8.4
+chevrolet cavalier wagon,chevrolet,cavalier wagon,4,112.0,88,1197.48,18.6,1982,usa,False,8.71
+chevrolet cavalier 2-door,chevrolet,cavalier 2-door,4,112.0,88,1086.35,18.0,1982,usa,False,6.92
+pontiac j2000 se hatchback,pontiac,j2000 se hatchback,4,112.0,85,1168.0,16.2,1982,usa,False,7.59
+dodge aries se,dodge,aries se,4,135.0,84,1145.32,16.0,1982,usa,False,8.11
+pontiac phoenix,pontiac,phoenix,4,151.0,90,1240.58,18.0,1982,usa,False,8.71
+ford fairmont futura,ford,fairmont futura,4,140.0,92,1299.54,16.4,1982,usa,False,9.8
+amc concord dl,amc,concord dl,4,151.0,96,1376.65,20.5,1982,usa,True,10.23
+volkswagen rabbit l,volkswagen,rabbit l,4,105.0,74,898.11,15.3,1982,europe,False,6.53
+mazda glc custom l,mazda,glc custom l,4,91.0,68,918.52,18.2,1982,japan,False,6.36
+mazda glc custom,mazda,glc custom,4,91.0,68,893.58,17.6,1982,japan,False,7.59
+plymouth horizon miser,plymouth,horizon miser,4,105.0,63,963.88,14.7,1982,usa,False,6.19
+mercury lynx l,mercury,lynx l,4,98.0,70,963.88,17.3,1982,usa,False,6.53
+nissan stanza xe,nissan,stanza xe,4,120.0,88,979.76,14.5,1982,japan,False,6.53
+honda accord,honda,accord,4,107.0,75,1000.17,14.5,1982,japan,False,6.53
+toyota corolla,toyota,corolla,4,108.0,70,1018.31,16.9,1982,japan,False,6.92
+honda civic,honda,civic,4,91.0,67,891.31,15.0,1982,japan,False,6.19
+honda civic (auto),honda,civic (auto),4,91.0,67,891.31,15.7,1982,japan,False,7.35
+datsun 310 gx,datsun,310 gx,4,91.0,67,904.92,16.2,1982,japan,False,6.19
+buick century limited,buick,century limited,6,181.0,110,1335.83,16.4,1982,usa,False,9.41
+oldsmobile cutlass ciera (diesel),oldsmobile,cutlass ciera (diesel),6,262.0,85,1367.58,17.0,1982,usa,False,6.19
+chrysler lebaron medallion,chrysler,lebaron medallion,4,156.0,92,1172.54,14.5,1982,usa,False,9.05
+ford granada l,ford,granada l,6,232.0,112,1285.93,14.7,1982,usa,False,10.69
+toyota celica gt,toyota,celica gt,4,144.0,96,1208.82,13.9,1982,japan,False,7.35
+dodge charger 2.2,dodge,charger 2.2,4,135.0,84,1075.01,13.0,1982,usa,False,6.53
+chevrolet camaro,chevrolet,camaro,4,151.0,90,1338.1,17.3,1982,usa,False,8.71
+ford mustang gl,ford,mustang gl,4,140.0,86,1265.52,15.6,1982,usa,False,8.71
+volkswagen pickup,volkswagen,pickup,4,97.0,52,966.15,24.6,1982,europe,False,5.35
+dodge rampage,dodge,rampage,4,135.0,84,1040.99,11.6,1982,usa,False,7.35
+ford ranger,ford,ranger,4,120.0,79,1190.68,18.6,1982,usa,False,8.4
+chevrolet s-10,chevrolet,s-10,4,119.0,82,1233.77,19.4,1982,usa,False,7.59
