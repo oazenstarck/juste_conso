@@ -2,8 +2,7 @@
 
 ## Comment lancer le jeu
 
-cd C:\Users\methy\Desktop\plateforme\projets\B1\IA\juste_conso\oscar
-python game.py
+python src/game.py
 
 ## Ce qu'on a appris de l'IA
 Une IA telle que l'on utilise permet de trouver des relations entre 
