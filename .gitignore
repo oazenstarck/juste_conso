@@ -1,0 +1,5 @@
+oscar/__pycache__
+Lib/
+Include/
+Scripts/
+*.cfg
