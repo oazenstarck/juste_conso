@@ -22,7 +22,12 @@ def train_ai(path='../dataset/converted_cars.csv'):
     
 
 def read_propositions(text):
-    pass
+    try:
+        retour = float(text)
+        return retour
+    except ValueError:
+        return None
+        
 
 
 def compare(proposition_player, proposition_ai, real_value):
@@ -37,3 +42,4 @@ def play_game(modele, test, nb_rounds=5):
 
     cars = test.sample(nb_rounds)
 
+print(read_propositions("8,5"))
