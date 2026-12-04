@@ -2,7 +2,7 @@
 
 ## Comment lancer le jeu
 
-python src/game.py
+python oscar/game.py
 
 ## Ce qu'on a appris de l'IA
 Une IA telle que l'on utilise permet de trouver des relations entre 
